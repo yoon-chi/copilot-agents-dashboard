@@ -1,0 +1,316 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Copilot Creature Pen</title>
+<style>
+  body{margin:0;background:#0d1117;color:#e6edf3;font:14px/1.4 ui-monospace,Menlo,monospace;display:flex;height:100vh;overflow:hidden}
+  #pen{flex:1;position:relative;background:#0d1117}
+  canvas{display:block;width:100%;height:100%;image-rendering:pixelated;cursor:pointer}
+  #hud{position:absolute;top:12px;left:14px;color:#8b949e;font-size:12px}
+  #hud b{color:#e6edf3}
+  #hud .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3fb950;margin-right:6px;box-shadow:0 0 6px #3fb950}
+  #hud .dot.off{background:#f85149;box-shadow:none}
+  #side{width:340px;background:#161b22;border-left:1px solid #30363d;padding:18px;overflow:auto;display:none}
+  #side.open{display:block}
+  #side h2{margin:0 0 4px;font-size:18px} #side .meta{color:#8b949e;font-size:12px;margin-bottom:14px}
+  #side h3{font-size:11px;color:#8b949e;text-transform:uppercase;letter-spacing:.08em;margin:18px 0 6px}
+  #side ul{list-style:none;padding:0;margin:0} #side li{padding:6px 0;border-top:1px solid #30363d;font-size:12px}
+  #side li .t{color:#8b949e} #side li .w{color:#d29922}
+  .lvl{display:inline-block;background:#30363d;border-radius:10px;padding:1px 8px;font-size:11px;margin-left:6px}
+  #side .x{float:right;cursor:pointer;color:#8b949e}
+  #tabs{position:absolute;top:10px;right:14px;display:flex;gap:4px;background:#161b22;border:1px solid #30363d;border-radius:6px;padding:3px}
+  #tabs button{background:none;border:0;color:#8b949e;font:12px ui-monospace;padding:4px 10px;border-radius:4px;cursor:pointer}
+  #tabs button.on{background:#30363d;color:#e6edf3}
+  #sess{position:absolute;inset:0;display:none;flex-direction:column;background:#0d1117;padding:48px 20px 16px}
+  #sess.open{display:flex}
+  #sbar{display:flex;gap:10px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+  #sbar input[type=search]{flex:1;min-width:200px;background:#161b22;border:1px solid #30363d;color:#e6edf3;border-radius:6px;padding:6px 10px;font:13px ui-monospace}
+  #sbar select{background:#161b22;border:1px solid #30363d;color:#e6edf3;border-radius:6px;padding:6px;font:12px ui-monospace}
+  .btn{background:#21262d;border:1px solid #30363d;color:#e6edf3;border-radius:6px;padding:6px 12px;font:12px ui-monospace;cursor:pointer}
+  .btn.danger{background:#3d1a1d;border-color:#f85149;color:#ff7b72} .btn:disabled{opacity:.4;cursor:default}
+  #stbl{flex:1;overflow:auto;border:1px solid #30363d;border-radius:6px}
+  #stbl table{width:100%;border-collapse:collapse;font-size:12px} #stbl th{position:sticky;top:0;background:#161b22;color:#8b949e;text-align:left;padding:8px;font-weight:600;cursor:pointer;user-select:none}
+  #stbl td{padding:7px 8px;border-top:1px solid #21262d;vertical-align:top;white-space:nowrap} #stbl tr:hover td{background:#161b22}
+  #stbl td.nm{white-space:normal;max-width:360px} .dim{color:#6e7681} .badge{font-size:10px;border-radius:10px;padding:1px 7px;background:#1f6f2f;color:#a6f5b0;margin-left:6px}
+  .rm{color:#8b949e;cursor:pointer;background:none;border:0;font:12px ui-monospace} .rm:hover{color:#ff7b72} .rm:disabled{opacity:.3;cursor:default}
+  #sfoot{color:#8b949e;font-size:12px;margin-top:8px;display:flex;justify-content:space-between}
+</style>
+<div id="pen">
+  <canvas id="c"></canvas>
+  <div id="hud"><span class="dot" id="dot"></span><b id="hudt">connecting…</b></div>
+  <div id="tabs"><button class="on" data-v="pen">Pen</button><button data-v="sess">Sessions</button></div>
+  <div id="sess">
+    <div id="sbar">
+      <input type="search" id="q" placeholder="search name, repo, cwd, id…">
+      <select id="filt"><option value="all">all</option><option value="named">named only</option><option value="unnamed">unnamed only</option><option value="empty">no turns</option><option value="open">open now</option></select>
+      <button class="btn" id="refresh">↻ refresh</button>
+      <button class="btn danger" id="delsel" disabled>delete selected</button>
+    </div>
+    <div id="stbl"><table><thead><tr>
+      <th style="width:24px"><input type="checkbox" id="selall"></th>
+      <th data-k="name">Name</th><th data-k="repository">Repository</th><th data-k="cwd">Directory</th>
+      <th data-k="turns">Turns</th><th data-k="size">Size</th><th data-k="updated_at">Updated</th><th data-k="created_at">Created</th><th></th>
+    </tr></thead><tbody id="sbody"></tbody></table></div>
+    <div id="sfoot"><span id="scount"></span><span class="dim">delete removes the local folder + index rows · sessions open in a running CLI cannot be deleted</span></div>
+  </div>
+</div>
+<aside id="side"></aside>
+<script>
+// ---------- sprites (12x14, letters map to palette per creature) ----------
+// . transparent  B body  D dark  E eye  W white  A accessory  H highlight
+const BODY = [
+".....BBBB.....",
+"...BBBBBBBB...",
+"..BBBBBBBBBB..",
+".BBBBBBBBBBBB.",
+".BBEEBBBBEEBB.",
+".BBEEBBBBEEBB.",
+".BBBBBBBBBBBB.",
+".BBBBDDDDBBBB.",
+"..BBBBBBBBBB..",
+"..BBBBBBBBBB..",
+"...BBBBBBBB...",
+"..BB..BB..BB..",
+];
+const ACC = {
+  "Copilot CLI": [            // little terminal prompt on belly
+    [8,4,'A'],[8,5,'A'],[9,5,'A'],[9,6,'A'],[8,7,'A'],[8,8,'A'],[9,8,'A'],[9,9,'A']],
+  "Copilot Code Review": [    // glasses
+    [3,2,'A'],[3,3,'A'],[3,4,'A'],[3,5,'A'],[3,8,'A'],[3,9,'A'],[3,10,'A'],[3,11,'A'],
+    [6,2,'A'],[6,3,'A'],[6,4,'A'],[6,5,'A'],[6,8,'A'],[6,9,'A'],[6,10,'A'],[6,11,'A'],
+    [4,2,'A'],[5,2,'A'],[4,5,'A'],[5,5,'A'],[4,8,'A'],[5,8,'A'],[4,11,'A'],[5,11,'A'],[4,6,'A'],[4,7,'A']],
+  "Copilot Coding Agent": [   // hard hat
+    [0,3,'A'],[0,4,'A'],[0,5,'A'],[0,6,'A'],[0,7,'A'],[0,8,'A'],[0,9,'A'],[0,10,'A'],
+    [1,2,'A'],[1,3,'A'],[1,4,'A'],[1,5,'A'],[1,6,'A'],[1,7,'A'],[1,8,'A'],[1,9,'A'],[1,10,'A'],[1,11,'A'],
+    [2,1,'A'],[2,2,'A'],[2,11,'A'],[2,12,'A'],[0,6,'H'],[0,7,'H']],
+};
+const PAL = {
+  "Copilot CLI":          {B:"#3fb950",D:"#1f6f2f",E:"#0d1117",W:"#fff",A:"#0d1117",H:"#a6f5b0"},
+  "Copilot Code Review":  {B:"#a371f7",D:"#5a3aa5",E:"#0d1117",W:"#fff",A:"#0d1117",H:"#d9c7ff"},
+  "Copilot Coding Agent": {B:"#2f81f7",D:"#1b4f9c",E:"#0d1117",W:"#fff",A:"#d29922",H:"#fde68a"},
+};
+const FALLBACK = {B:"#d29922",D:"#8a5f0f",E:"#0d1117",W:"#fff",A:"#0d1117",H:"#fff"};
+
+function frameGrid(status, t) {
+  const g = BODY.map(r => r.split(''));
+  const blink = Math.floor(t / 180) % 23 === 0;
+  if (status === 'sleeping' || blink) {               // closed eyes
+    for (const r of [4]) for (const c of [2,3,8,9]) g[r][c] = 'B';
+    for (const c of [2,3,8,9]) g[5][c] = 'D';
+  }
+  if (status === 'working') {                          // arms up/down + open mouth
+    const up = Math.floor(t / 150) % 2 === 0;
+    const r = up ? 5 : 8;
+    g[r][0] = 'B'; g[r][13] = 'B'; g[r+1][0] = 'B'; g[r+1][13] = 'B';
+    g[7][5] = 'D'; g[7][8] = 'D'; g[8][6] = 'D'; g[8][7] = 'D';
+  } else {                                             // resting arms
+    g[8][0] = 'B'; g[8][13] = 'B';
+  }
+  if (status === 'awake') { g[7][5] = 'B'; g[7][8] = 'B'; }  // small smile
+  return g;
+}
+
+// ---------- world ----------
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+let W = 0, H = 0, creatures = [], hovered = null, selected = null, stateOk = false;
+
+function resize(){ W = cv.width = cv.clientWidth; H = cv.height = cv.clientHeight; }
+addEventListener('resize', resize); resize();
+
+function level(n){ return Math.max(1, Math.floor(Math.log2(n + 1))); }
+
+function makeCreature(a, i){
+  return { ...a, x: W * (0.2 + 0.3 * i) % (W - 100) + 50, y: 0, tx: 0, dir: 1, wait: 0, bob: Math.random()*1000, msg: '' };
+}
+function syncState(s){
+  const seen = new Set();
+  s.agents.forEach((a, i) => {
+    seen.add(a.name);
+    let c = creatures.find(c => c.name === a.name);
+    if (!c) { c = makeCreature(a, i); c.tx = c.x; creatures.push(c); }
+    else Object.assign(c, a);
+  });
+  creatures = creatures.filter(c => seen.has(c.name));
+  if (selected) { selected = creatures.find(c => c.name === selected.name); renderSide(); }
+}
+
+function drawCreature(c, t){
+  const pal = PAL[c.name] || FALLBACK;
+  const lvl = level(c.sessions);
+  const px = 3 + Math.min(lvl, 8) * 0.6;                 // bigger with level
+  const g = frameGrid(c.status, t + c.bob);
+  for (const [r, col, ch] of (ACC[c.name] || [])) g[r][col] = ch;
+  const w = g[0].length * px, h = g.length * px;
+  const bob = c.status === 'sleeping' ? 0 : Math.sin((t + c.bob) / (c.status === 'working' ? 120 : 420)) * (c.status === 'working' ? 3 : 1.5);
+  const floor = H - 70;
+  const x0 = c.x - w / 2, y0 = floor - h + bob;
+  c.box = [x0, y0, w, h]; c.y = y0;
+  // shadow
+  ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.beginPath(); ctx.ellipse(c.x, floor + 4, w * 0.45, 5, 0, 0, 7); ctx.fill();
+  ctx.save(); ctx.translate(c.x, 0); ctx.scale(c.dir, 1); ctx.translate(-c.x, 0);
+  for (let r = 0; r < g.length; r++) for (let col = 0; col < g[r].length; col++) {
+    const ch = g[r][col]; if (ch === '.') continue;
+    ctx.fillStyle = pal[ch] || pal.B;
+    ctx.fillRect(Math.round(x0 + col * px), Math.round(y0 + r * px), Math.ceil(px), Math.ceil(px));
+  }
+  ctx.restore();
+  // effects
+  ctx.font = '12px ui-monospace'; ctx.textAlign = 'center';
+  if (c.status === 'sleeping') {
+    const z = ((t + c.bob) / 30) % 40;
+    ctx.fillStyle = `rgba(139,148,158,${1 - z / 40})`; ctx.fillText('z', c.x + w / 2 + 6, y0 - z);
+  }
+  if (c.status === 'working') {
+    const k = Math.floor(t / 200) % 3;
+    ctx.fillStyle = '#d29922'; ctx.fillText('⚙' + '.'.repeat(k + 1), c.x, y0 - 14);
+  }
+  // label
+  ctx.fillStyle = hovered === c || selected === c ? '#fff' : '#8b949e';
+  ctx.fillText(c.name.replace('Copilot ', ''), c.x, floor + 24);
+  ctx.fillStyle = '#6e7681'; ctx.font = '10px ui-monospace';
+  const openN = c.open_sessions?.length || 0;
+  ctx.fillText(`Lv${lvl} · ${c.sessions} sess${openN ? ` · ${openN} open` : ''}`, c.x, floor + 38);
+}
+
+function step(c, dt){
+  if (c.status === 'sleeping') return;
+  const speed = c.status === 'working' ? 0.015 : 0.035;
+  if (c.wait > 0) { c.wait -= dt; return; }
+  if (Math.abs(c.tx - c.x) < 2) {
+    c.wait = 1500 + Math.random() * 4000;
+    c.tx = 60 + Math.random() * (W - 120);
+    c.dir = c.tx > c.x ? 1 : -1;
+    return;
+  }
+  c.x += Math.sign(c.tx - c.x) * speed * dt;
+}
+
+let last = performance.now();
+function loop(now){
+  const dt = Math.min(50, now - last); last = now;
+  ctx.clearRect(0, 0, W, H);
+  // ground
+  ctx.fillStyle = '#161b22'; ctx.fillRect(0, H - 66, W, 66);
+  ctx.fillStyle = '#21262d'; for (let x = 0; x < W; x += 14) ctx.fillRect(x, H - 66, 7, 3);
+  creatures.sort((a, b) => a.x - b.x).forEach(c => { step(c, dt); drawCreature(c, now); });
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+
+// ---------- interaction ----------
+function hit(e){
+  const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+  return creatures.find(c => c.box && x >= c.box[0] - 6 && x <= c.box[0] + c.box[2] + 6 && y >= c.box[1] - 6 && y <= c.box[1] + c.box[3] + 6);
+}
+cv.addEventListener('mousemove', e => { hovered = hit(e); cv.style.cursor = hovered ? 'pointer' : 'default'; });
+cv.addEventListener('click', e => { selected = hit(e); renderSide(); });
+
+function renderSide(){
+  const s = document.getElementById('side');
+  if (!selected) { s.classList.remove('open'); return; }
+  const c = selected, esc = t => (t ?? '').toString().replace(/[<>&]/g, m => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[m]));
+  const open = (c.open_sessions || []).map(o =>
+    `<li>${o.working ? '<span class="w">● working</span>' : '○ idle ' + o.idle_seconds + 's'} — ${esc(o.name || o.id.slice(0,8))}<br><span class="t">${esc(o.last_event || '')} · pid ${o.pid}</span></li>`).join('');
+  const recent = (c.recent || []).map(r =>
+    `<li>${esc(r.summary || '(untitled)')}<br><span class="t">${esc(r.created_at.slice(0,16).replace('T',' '))}${r.repository ? ' · ' + esc(r.repository) : ''}</span></li>`).join('');
+  s.innerHTML = `<span class="x" onclick="selected=null;renderSide()">✕</span>
+    <h2>${esc(c.name)}<span class="lvl">Lv ${level(c.sessions)}</span></h2>
+    <div class="meta">${c.status} · ${c.sessions} sessions · last seen ${esc(c.last_seen.slice(0,10))}${c.live ? '' : ' · snapshot only'}</div>
+    ${c.live ? `<h3>Open sessions (${c.open_sessions.length})</h3><ul>${open || '<li class="t">none</li>'}</ul>` : ''}
+    <h3>Recent sessions</h3><ul>${recent}</ul>`;
+  s.classList.add('open');
+}
+
+// ---------- polling ----------
+async function poll(){
+  try {
+    const s = await (await fetch('/state', { cache: 'no-store' })).json();
+    syncState(s); stateOk = true;
+    const working = s.agents.filter(a => a.status === 'working').length;
+    document.getElementById('hudt').textContent = `${s.agents.length} creatures · ${working} working · ${new Date().toLocaleTimeString()}`;
+  } catch (e) { stateOk = false; document.getElementById('hudt').textContent = 'server offline — run: python3 server.py'; }
+  document.getElementById('dot').classList.toggle('off', !stateOk);
+}
+poll(); setInterval(poll, 2000);
+
+// ---------- sessions view ----------
+const $ = id => document.getElementById(id);
+let sessions = [], sortK = 'updated_at', sortDir = -1, sel = new Set(), view = 'pen';
+const esc = t => (t ?? '').toString().replace(/[<>&"]/g, m => ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[m]));
+const fmtSize = b => b > 1e6 ? (b/1e6).toFixed(1)+' MB' : (b/1e3).toFixed(0)+' KB';
+const fmtDate = s => s ? s.slice(0,16).replace('T',' ') : '—';
+const home = /^\/Users\/[^/]+/;
+
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+  view = b.dataset.v;
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
+  $('sess').classList.toggle('open', view === 'sess');
+  $('hud').style.display = view === 'sess' ? 'none' : '';
+  if (view === 'sess') loadSessions();
+});
+
+async function loadSessions(){
+  $('scount').textContent = 'loading…';
+  sessions = (await (await fetch('/sessions', {cache:'no-store'})).json()).sessions;
+  sel = new Set([...sel].filter(id => sessions.some(s => s.id === id)));
+  renderSessions();
+}
+
+function filtered(){
+  const q = $('q').value.toLowerCase(), f = $('filt').value;
+  return sessions.filter(s => {
+    if (f === 'named' && !s.user_named && !s.name) return false;
+    if (f === 'unnamed' && s.name) return false;
+    if (f === 'empty' && s.turns > 0) return false;
+    if (f === 'open' && !s.open_pid) return false;
+    return !q || [s.name, s.repository, s.cwd, s.branch, s.id].some(v => (v||'').toLowerCase().includes(q));
+  }).sort((a, b) => {
+    const x = a[sortK] ?? '', y = b[sortK] ?? '';
+    return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * sortDir;
+  });
+}
+
+function renderSessions(){
+  const rows = filtered();
+  $('sbody').innerHTML = rows.map(s => `<tr data-id="${s.id}">
+    <td><input type="checkbox" class="ck" ${sel.has(s.id)?'checked':''} ${s.open_pid?'disabled':''}></td>
+    <td class="nm">${s.name ? esc(s.name) : '<span class="dim">(untitled)</span>'}${s.open_pid ? '<span class="badge">open</span>' : ''}<br><span class="dim">${s.id.slice(0,8)}${s.branch ? ' · '+esc(s.branch) : ''}</span></td>
+    <td>${esc(s.repository || '—')}</td>
+    <td title="${esc(s.cwd||'')}">${esc((s.cwd||'—').replace(home,'~'))}</td>
+    <td>${s.turns}</td><td>${fmtSize(s.size)}</td>
+    <td>${fmtDate(s.updated_at)}</td><td>${fmtDate(s.created_at)}</td>
+    <td><button class="rm" title="${s.open_pid ? 'open in pid '+s.open_pid : 'delete'}" ${s.open_pid?'disabled':''}>✕</button></td>
+  </tr>`).join('');
+  const total = sessions.reduce((a, s) => a + s.size, 0);
+  $('scount').textContent = `${rows.length} of ${sessions.length} sessions · ${fmtSize(total)} total · ${sel.size} selected`;
+  $('delsel').disabled = sel.size === 0;
+  $('delsel').textContent = sel.size ? `delete ${sel.size} selected` : 'delete selected';
+  document.querySelectorAll('#stbl th[data-k]').forEach(th => th.textContent = th.textContent.replace(/ [▲▼]$/, '') + (th.dataset.k === sortK ? (sortDir < 0 ? ' ▼' : ' ▲') : ''));
+}
+
+$('q').oninput = $('filt').onchange = renderSessions;
+$('refresh').onclick = loadSessions;
+document.querySelectorAll('#stbl th[data-k]').forEach(th => th.onclick = () => {
+  if (sortK === th.dataset.k) sortDir *= -1; else { sortK = th.dataset.k; sortDir = th.dataset.k.endsWith('_at') || th.dataset.k === 'turns' || th.dataset.k === 'size' ? -1 : 1; }
+  renderSessions();
+});
+$('selall').onchange = e => { filtered().forEach(s => { if (!s.open_pid) e.target.checked ? sel.add(s.id) : sel.delete(s.id); }); renderSessions(); };
+$('sbody').onclick = e => {
+  const tr = e.target.closest('tr'); if (!tr) return;
+  const id = tr.dataset.id;
+  if (e.target.classList.contains('ck')) { e.target.checked ? sel.add(id) : sel.delete(id); renderSessions(); }
+  else if (e.target.classList.contains('rm')) removeSessions([id]);
+};
+$('delsel').onclick = () => removeSessions([...sel]);
+
+async function removeSessions(ids){
+  const names = ids.map(id => sessions.find(s => s.id === id)?.name || id.slice(0,8));
+  const preview = names.slice(0,5).join('\n') + (names.length > 5 ? `\n…and ${names.length-5} more` : '');
+  if (!confirm(`Permanently delete ${ids.length} session${ids.length>1?'s':''}?\n\n${preview}\n\nThis removes the local history folder and index entries. It cannot be undone.`)) return;
+  const r = await fetch('/sessions/delete', { method: 'POST', headers: {'Content-Type':'application/json','X-Pen':'1'}, body: JSON.stringify({ ids }) });
+  const { results } = await r.json();
+  const failed = results.filter(x => x.code !== 200);
+  ids.forEach(id => sel.delete(id));
+  if (failed.length) alert('Some sessions were not deleted:\n' + failed.map(f => `${f.id.slice(0,8)}: ${f.message}`).join('\n'));
+  loadSessions();
+}
+</script>

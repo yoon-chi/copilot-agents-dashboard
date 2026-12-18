@@ -1,0 +1,4223 @@
+[
+ {
+  "id": "3574630a",
+  "agent": "Copilot Coding Agent",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-05-29T21:24:44Z",
+  "source": "cloud"
+ },
+ {
+  "id": "dea40f42",
+  "agent": "Copilot Coding Agent",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-06-11T20:26:01Z",
+  "source": "cloud"
+ },
+ {
+  "id": "a2fdf333",
+  "agent": "Copilot Coding Agent",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-06-18T14:09:00Z",
+  "source": "cloud"
+ },
+ {
+  "id": "f7cc7bfa",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-06-25T06:32:22.062Z",
+  "source": "cloud"
+ },
+ {
+  "id": "f38d69ec-089b-4dbf-a252-93cccecfba24",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-07-09T20:17:47.428Z",
+  "source": "local"
+ },
+ {
+  "id": "0f312d72-0357-410f-ad69-15ffc44f6d73",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-07-09T20:27:55.263Z",
+  "source": "local"
+ },
+ {
+  "id": "6ffa377a-4697-4460-990d-bd64f1dce772",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "fix/update-namespace-name-used-in-federated-credential-for-kv-access",
+  "summary": "Create Temporary Pod for Dev Cluster",
+  "created_at": "2026-07-09T20:28:19.215Z",
+  "source": "local"
+ },
+ {
+  "id": "48f4670b-9368-40ac-8289-8ade71d56366",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Fix New Terminal Appearance",
+  "created_at": "2026-07-10T15:54:23.019Z",
+  "source": "local"
+ },
+ {
+  "id": "8b53bd0b-ea63-4900-be19-f75cd61bb79c",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-07-10T16:00:29.843Z",
+  "source": "local"
+ },
+ {
+  "id": "0116d148-1a31-4aa0-b6b9-f26512ab2744",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Permalinks Upstream Issue",
+  "created_at": "2026-07-10T16:00:42.716Z",
+  "source": "local"
+ },
+ {
+  "id": "8d9e2c01-b81c-44e6-a21c-46e6ac6dda6c",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Explore Git Blame Extension",
+  "created_at": "2026-07-10T16:11:34.730Z",
+  "source": "local"
+ },
+ {
+  "id": "5655c92c-8026-45f4-bc76-54ceadba0f5e",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Remove Finalizer From Cluster",
+  "created_at": "2026-07-10T16:22:51.497Z",
+  "source": "local"
+ },
+ {
+  "id": "9d6f64be-b108-4b98-a341-610a23163126",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Check Managed Identity Creation",
+  "created_at": "2026-07-10T18:32:08.362Z",
+  "source": "local"
+ },
+ {
+  "id": "9f9977dd-0a6e-4dab-b7bc-9c4d468f1b0e",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/add-repo-identity-as-action-secrets",
+  "summary": "Update Application CRD and Secrets",
+  "created_at": "2026-07-10T18:56:03.241Z",
+  "source": "local"
+ },
+ {
+  "id": "f80ee435-6b19-4161-a4bc-68d1433cd4ff",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/add-repo-identity-as-action-secrets",
+  "summary": "Review ProviderConfig API Version",
+  "created_at": "2026-07-10T20:37:50.748Z",
+  "source": "local"
+ },
+ {
+  "id": "a52f5001-e23a-4ac1-b43d-1c5cdbf30e55",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "fix/update-namespace-name-used-in-federated-credential-for-kv-access",
+  "summary": "Check Flux-System Secret in Key Vault",
+  "created_at": "2026-07-10T20:50:05.790Z",
+  "source": "local"
+ },
+ {
+  "id": "6b217464-08cb-4e95-ba2b-0f2eab2723e7",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Install Terraform CLI",
+  "created_at": "2026-07-10T21:01:52.277Z",
+  "source": "local"
+ },
+ {
+  "id": "d7351f07-8c96-4e8d-8c50-e145ef551fb2",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Troubleshoot Crossplane Failures",
+  "created_at": "2026-07-11T03:22:04.933Z",
+  "source": "local"
+ },
+ {
+  "id": "b257419b-8415-4db8-a14b-5f72f601c869",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Troubleshoot Kubernetes Identity Secret",
+  "created_at": "2026-07-13T15:22:27.757Z",
+  "source": "local"
+ },
+ {
+  "id": "96c5c9a3-8dbb-4ca1-accb-80300e5626b5",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-07-13T17:16:46.537Z",
+  "source": "local"
+ },
+ {
+  "id": "2856a0e4-9708-497a-9927-fb7d490a9324",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-07-13T17:17:11.722Z",
+  "source": "local"
+ },
+ {
+  "id": "52f94a3f-c5f5-451f-9cbe-980685b616b3",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Patch Kubernetes Object",
+  "created_at": "2026-07-13T17:17:31.743Z",
+  "source": "local"
+ },
+ {
+  "id": "835fcde5-ce3d-423c-9aae-1885390aebf1",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-07-13T17:21:45.277Z",
+  "source": "local"
+ },
+ {
+  "id": "41638f97-4c22-4039-96d2-58c602460ea6",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-07-13T18:52:58.585Z",
+  "source": "local"
+ },
+ {
+  "id": "aa359561-ea97-4105-ac8d-3027103b8317",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Debug Crossplane Object Status",
+  "created_at": "2026-07-13T18:54:16.725Z",
+  "source": "local"
+ },
+ {
+  "id": "ad1bf3f0-7ade-472b-80ff-35c634012b05",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Troubleshoot ReconcileError Issue",
+  "created_at": "2026-07-13T19:33:09.264Z",
+  "source": "local"
+ },
+ {
+  "id": "a45592be-95cd-4a3a-888b-cc9b11c6e77f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Session Termination Command",
+  "created_at": "2026-07-13T20:23:00.733Z",
+  "source": "local"
+ },
+ {
+  "id": "3e121456-49fa-41b3-b499-d01d05c26a9f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-07-13T20:33:45.369Z",
+  "source": "local"
+ },
+ {
+  "id": "4a8c1cbc-e903-4503-9e2e-2acf004c78fd",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Troubleshoot Crossplane Resource Error",
+  "created_at": "2026-07-13T20:49:31.389Z",
+  "source": "local"
+ },
+ {
+  "id": "61480ca2-2dbe-4750-85b6-93bf1d51daf7",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Debug Environment Secret Creation",
+  "created_at": "2026-07-13T21:31:42.063Z",
+  "source": "local"
+ },
+ {
+  "id": "eafdb0a0-4d7c-4e7d-ad8e-c0fdd7cb9e69",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Investigate API Version Usage",
+  "created_at": "2026-07-15T13:44:59.493Z",
+  "source": "local"
+ },
+ {
+  "id": "835041bd-e910-45e6-92c7-9d85537e46e0",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "feat/use-stjudedev-github-app-for-github-crossplane-provider",
+  "summary": "Investigate API Access Error",
+  "created_at": "2026-07-15T14:01:03.493Z",
+  "source": "local"
+ },
+ {
+  "id": "99e1c3a3-68ad-468d-8002-a30d948dfa9a",
+  "agent": "Copilot CLI",
+  "repository": "crossplane-contrib/provider-upjet-github",
+  "branch": null,
+  "summary": "Troubleshoot Environment Secrets Provisioning",
+  "created_at": "2026-07-15T14:43:43.057Z",
+  "source": "local"
+ },
+ {
+  "id": "ea4f1f7f-7340-46a5-b645-d5f78d03b21f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-07-15T14:50:13.676Z",
+  "source": "local"
+ },
+ {
+  "id": "5d762685-829c-4d1a-94e6-14237933be28",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Cloud Security Status Update",
+  "created_at": "2026-07-15T15:24:26.497Z",
+  "source": "local"
+ },
+ {
+  "id": "9a02b937-db51-4581-b51a-0537cbcfeaf9",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Debug Terraform Plugin Error",
+  "created_at": "2026-07-15T16:40:19.360Z",
+  "source": "local"
+ },
+ {
+  "id": "ce535e16-b8e3-4437-9bdb-93978922da51",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/docs",
+  "branch": "main",
+  "summary": "Troubleshoot Docker Build Issues",
+  "created_at": "2026-07-15T18:39:12.664Z",
+  "source": "local"
+ },
+ {
+  "id": "24894eee-c9e8-4fe7-bb7b-1a6a3956c66e",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-07-15T21:04:31.819Z",
+  "source": "local"
+ },
+ {
+  "id": "f07abf57-3f9b-4da2-8bf1-698fe50e3d9a",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/cicd-workflows",
+  "branch": "main",
+  "summary": "Check Environment Secrets Values",
+  "created_at": "2026-07-15T21:34:54.772Z",
+  "source": "local"
+ },
+ {
+  "id": "ab65ff00-aff4-4344-807e-c68f11eda455",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Check Environment Secret Value",
+  "created_at": "2026-07-16T01:34:54.772Z",
+  "source": "local"
+ },
+ {
+  "id": "825cca53-a41c-4ada-ae00-6e04e3d0393a",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/multi-service-previews",
+  "summary": "Troubleshoot Crossplane Resource Composition",
+  "created_at": "2026-07-16T16:45:36.121Z",
+  "source": "local"
+ },
+ {
+  "id": "b68156ad-511b-4077-b22d-aaaa6e6e36a5",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Install Kind",
+  "created_at": "2026-07-16T21:20:36.587Z",
+  "source": "local"
+ },
+ {
+  "id": "ca7e0c86-de14-48e1-ac93-7c9cb0d87e99",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/docs24",
+  "branch": "test-previews",
+  "summary": null,
+  "created_at": "2026-07-17T17:33:01.689Z",
+  "source": "local"
+ },
+ {
+  "id": "1a427a31-f755-47fe-a220-42c562fb0370",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/multi-service-previews",
+  "summary": "Fix Resource Composition Errors",
+  "created_at": "2026-07-17T17:36:56.315Z",
+  "source": "local"
+ },
+ {
+  "id": "744d990b-9d65-48e6-941b-f9ad38635755",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "fix/use-structured-object-properties",
+  "summary": null,
+  "created_at": "2026-07-20T14:50:46.366Z",
+  "source": "local"
+ },
+ {
+  "id": "030efd89-eb0b-447e-a726-829ff1a1be15",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/docs",
+  "branch": "main",
+  "summary": "Retrieve Azure Storage Values",
+  "created_at": "2026-07-20T15:30:29.524Z",
+  "source": "local"
+ },
+ {
+  "id": "a9c015d7-aa70-4857-b610-2bb9b132a049",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Lookup Environment Variables in Container",
+  "created_at": "2026-07-20T15:39:58.803Z",
+  "source": "local"
+ },
+ {
+  "id": "cef660b6-71e3-4554-9f05-8e536d50fe04",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Retrieve GitHub Org And Repo IDs",
+  "created_at": "2026-07-20T16:28:23.014Z",
+  "source": "local"
+ },
+ {
+  "id": "fd8ae99e-b9ab-4116-a4ca-263100416cfa",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Fix Azure CLI Login Error",
+  "created_at": "2026-07-20T18:08:36.591Z",
+  "source": "local"
+ },
+ {
+  "id": "7dfae45a-5bd7-418e-bc67-bf35059c1d4a",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate Preview App Claim Issue",
+  "created_at": "2026-07-20T19:15:44.148Z",
+  "source": "local"
+ },
+ {
+  "id": "66dabea6-fbd8-4c2f-aac4-2af26cd7f557",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/multi-service-previews",
+  "summary": "Review Cluster Services Deployment",
+  "created_at": "2026-07-20T20:20:13.037Z",
+  "source": "local"
+ },
+ {
+  "id": "5d60f65d-7b11-4724-9628-55d4c018915b",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Fix Forbidden Patch Error",
+  "created_at": "2026-07-20T20:20:32.054Z",
+  "source": "local"
+ },
+ {
+  "id": "0ee75452-f592-4cfe-baa6-12b0287dafe6",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/multi-service-previews",
+  "summary": "Fix RBAC Permissions for Preview App",
+  "created_at": "2026-07-21T13:44:05.654Z",
+  "source": "local"
+ },
+ {
+  "id": "1d40e67a-43eb-488f-aea6-699be5b91e6e",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Fix Crossplane Package Build Error",
+  "created_at": "2026-07-21T13:47:18.746Z",
+  "source": "local"
+ },
+ {
+  "id": "82399f71-aecf-4815-90f0-79e5975db8dd",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Deploy Docs25 Like Workspace Docs",
+  "created_at": "2026-07-21T18:44:38.246Z",
+  "source": "local"
+ },
+ {
+  "id": "dc54f7bd-320a-4b5c-a129-12b6a7f018cb",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/flux-capacitor",
+  "branch": "cometdatarelease_7_2026",
+  "summary": "Fix Preview Link Issue",
+  "created_at": "2026-07-21T20:12:08.011Z",
+  "source": "local"
+ },
+ {
+  "id": "50c80a60-4505-4ae4-a82d-0d0b3f395812",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Troubleshoot Key Vault Secrets",
+  "created_at": "2026-07-21T22:43:05.956Z",
+  "source": "local"
+ },
+ {
+  "id": "f0b1506a-d57f-44de-b443-5e15a25e70ed",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Deploy Preview and App Claims",
+  "created_at": "2026-07-22T14:03:17.227Z",
+  "source": "local"
+ },
+ {
+  "id": "05e4df1f-ba92-448e-af50-4c4b388cf6e9",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-07-22T14:25:52.002Z",
+  "source": "local"
+ },
+ {
+  "id": "7b780719-15b1-4d75-9cee-831e31f7635a",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-07-22T16:44:53.338Z",
+  "source": "local"
+ },
+ {
+  "id": "a4091235-4fd3-41b5-b732-7987ebeddd03",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Patch Finalizer for Managed Identity",
+  "created_at": "2026-07-22T16:53:43.936Z",
+  "source": "local"
+ },
+ {
+  "id": "129fb5aa-476c-4ef3-a83d-3273d094d554",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/flux-capacitor",
+  "branch": "main",
+  "summary": "Debug ListGithubPullRequests Error",
+  "created_at": "2026-07-22T17:50:52.484Z",
+  "source": "local"
+ },
+ {
+  "id": "ccceea0c-32ca-49a0-af7f-01fe5ae4c201",
+  "agent": "Copilot CLI",
+  "repository": "kluctl/template-controller",
+  "branch": "main",
+  "summary": "Reconcile External Secret",
+  "created_at": "2026-07-22T18:22:29.491Z",
+  "source": "local"
+ },
+ {
+  "id": "8abffc82-72fc-447f-9347-ab6d649ba7b1",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/flux-capacitor",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-07-22T18:41:30.528Z",
+  "source": "local"
+ },
+ {
+  "id": "0b8e9358-4c03-4a30-b3c0-d5ef96b72b2c",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/flux-capacitor",
+  "branch": "main",
+  "summary": "Debug ListGithubPullRequests Error",
+  "created_at": "2026-07-22T19:10:35.271Z",
+  "source": "local"
+ },
+ {
+  "id": "eb6248a3-05b2-47da-80fa-1777db7683d4",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Fix Token Script Error",
+  "created_at": "2026-07-22T19:21:20.672Z",
+  "source": "local"
+ },
+ {
+  "id": "b2b25a4d-ac16-472d-bf78-aedb1f68b9d1",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Check Token Functionality",
+  "created_at": "2026-07-22T19:23:08.535Z",
+  "source": "local"
+ },
+ {
+  "id": "7e457278-8956-41f1-bbe0-b622cda2e9e7",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/docs25",
+  "branch": null,
+  "summary": "Fix UserAssignedIdentity Parsing",
+  "created_at": "2026-07-22T19:44:55.433Z",
+  "source": "local"
+ },
+ {
+  "id": "f096a8cc-86e5-4b7b-85a0-398167b790b2",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Replace Value in External Secret",
+  "created_at": "2026-07-22T21:04:25.871Z",
+  "source": "local"
+ },
+ {
+  "id": "83efa076-6032-4d6d-adc6-1e495d377fb0",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-07-23T01:27:50.855Z",
+  "source": "local"
+ },
+ {
+  "id": "a9bf2868-dbe2-49bf-8ff2-935f1e9a7ac1",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Previews Deployment Claims",
+  "created_at": "2026-07-23T14:26:30.297Z",
+  "source": "local"
+ },
+ {
+  "id": "d12a618d-07e8-4d1d-a219-b1b59191f573",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "can you patch the finalizer to \"\" in resourcegroup.azure.m.upbound.io/docs25-pr-6-0fbe95368334",
+  "created_at": "2026-07-23T14:37:46.553Z",
+  "source": "local"
+ },
+ {
+  "id": "1d3b5c13-f538-43ee-a500-4996605a32ed",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/docs25",
+  "branch": null,
+  "summary": "Investigate Composite Input Parameters",
+  "created_at": "2026-07-23T16:10:55.693Z",
+  "source": "local"
+ },
+ {
+  "id": "8f253cbd-8f5d-46b8-8701-2b4944d2c6bc",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Patch Finalizer Command",
+  "created_at": "2026-07-23T16:17:32.224Z",
+  "source": "local"
+ },
+ {
+  "id": "3f7fbdc9-b48f-4bdb-940e-61278593565d",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Check Kustomization File Requirement",
+  "created_at": "2026-07-24T14:49:24.607Z",
+  "source": "local"
+ },
+ {
+  "id": "d787cccb-364b-474a-89d2-0a3e8a08ef5e",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Kustomization Reconciliation",
+  "created_at": "2026-07-24T15:46:31.203Z",
+  "source": "local"
+ },
+ {
+  "id": "c722e146-fefc-4ae5-8c27-94e5dedfb30a",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "refactor/remove-unused-sjcloud-pep-and-kv-resources",
+  "summary": "Query Key Vault Secret Names",
+  "created_at": "2026-07-24T18:16:25.012Z",
+  "source": "local"
+ },
+ {
+  "id": "c665d189-44ae-4852-b663-5b8a6dc75311",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Investigate Wait For App Claim",
+  "created_at": "2026-07-24T18:53:00.652Z",
+  "source": "local"
+ },
+ {
+  "id": "82567657-b3e7-48b6-90e4-ec9df41e4e03",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Automate YAML File Creation",
+  "created_at": "2026-07-24T19:52:14.061Z",
+  "source": "local"
+ },
+ {
+  "id": "1cc6f6a1-32bb-4b7a-bc02-df42596f32ca",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Investigate GITHUB_ORG in Deployment YAML",
+  "created_at": "2026-07-24T20:35:41.332Z",
+  "source": "local"
+ },
+ {
+  "id": "0339c5da-55e5-41ed-8bd6-a4eb070a7848",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "chore/rerun-shared-secrets",
+  "summary": "Sync Delorean Action Secrets",
+  "created_at": "2026-07-24T20:40:15.558Z",
+  "source": "local"
+ },
+ {
+  "id": "3076e31f-ede7-46fa-a83d-fb7861bb15cf",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot External Secret Error",
+  "created_at": "2026-07-24T21:04:13.099Z",
+  "source": "local"
+ },
+ {
+  "id": "9ce6996b-4dd3-4394-9391-36d151d5abe2",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/cookiecutter-templates",
+  "branch": "main",
+  "summary": "Summarize Changes Since July 20",
+  "created_at": "2026-07-27T14:43:02.698Z",
+  "source": "local"
+ },
+ {
+  "id": "db0a9be1-00d3-4db8-bcb6-4796e5ec3c75",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Review App Changes Since July 20",
+  "created_at": "2026-07-27T15:19:50.865Z",
+  "source": "local"
+ },
+ {
+  "id": "3cc19c67-274d-4e2c-8438-1e25b560f48f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Summarize New Features Since July 20",
+  "created_at": "2026-07-27T15:21:53.045Z",
+  "source": "local"
+ },
+ {
+  "id": "18dd8d97-1cca-4b8c-a097-ad210630517a",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Retrieve Last Copilot Session",
+  "created_at": "2026-07-27T15:55:19.618Z",
+  "source": "local"
+ },
+ {
+  "id": "6d28f6f0-6361-45e2-9b72-9f98ab6dd2fe",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-07-27T16:02:49.760Z",
+  "source": "local"
+ },
+ {
+  "id": "50241e08-c5cb-48d3-8c25-5743780eeaa4",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Check Default Service Account Permissions",
+  "created_at": "2026-07-27T21:23:59.810Z",
+  "source": "local"
+ },
+ {
+  "id": "1f4f6091-046e-42c2-b606-11bb6b4581f3",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Investigate Secret Mismatch",
+  "created_at": "2026-07-29T15:11:38.727Z",
+  "source": "local"
+ },
+ {
+  "id": "14b221e3-cb54-4fb0-b031-d4b444515fc0",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/helm-charts",
+  "branch": "main",
+  "summary": "Analyze CVE-2021-21240 Vulnerability",
+  "created_at": "2026-07-29T20:26:38.916Z",
+  "source": "local"
+ },
+ {
+  "id": "b328a44b-94a3-4d3a-9179-16ffb99663a4",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Check Pod Memory Limit",
+  "created_at": "2026-07-30T14:42:45.457Z",
+  "source": "local"
+ },
+ {
+  "id": "d2c7229e-ef16-4438-baeb-a0f7b9c9fb84",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Deploy Laravel Chart with App Claim",
+  "created_at": "2026-07-30T15:04:27.856Z",
+  "source": "local"
+ },
+ {
+  "id": "4c2bad41-a5e2-452d-96fd-a4c65af1a267",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "feat/add-previews-for-stjudecloud-apps",
+  "summary": "Review Onboarding Process Steps",
+  "created_at": "2026-07-30T18:43:48.915Z",
+  "source": "local"
+ },
+ {
+  "id": "226e7bba-bbba-43c2-b97d-94cf0033be90",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/cicd-workflows",
+  "branch": null,
+  "summary": "Check Repository Maintenance App",
+  "created_at": "2026-07-31T16:49:28.202Z",
+  "source": "local"
+ },
+ {
+  "id": "1445c375-14f2-4ccc-92c3-79522421da81",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "main",
+  "summary": "Configure Rollbar in Project",
+  "created_at": "2026-08-03T15:50:58.500Z",
+  "source": "local"
+ },
+ {
+  "id": "649a1c07-0057-4d1a-a223-6fc8ac57b036",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/docs",
+  "branch": "main",
+  "summary": "Setup API Routes and Middleware",
+  "created_at": "2026-08-03T19:40:26.425Z",
+  "source": "local"
+ },
+ {
+  "id": "b0aacf8b-987c-4ca4-bffa-76e2eb8b5581",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Understand REPO_SLUG Variable",
+  "created_at": "2026-08-04T17:04:00.990Z",
+  "source": "local"
+ },
+ {
+  "id": "01f6fa3f-ea9b-4a83-9c87-db1c937aa5d4",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Fix ServiceMonitor Permissions",
+  "created_at": "2026-08-04T19:25:05.572Z",
+  "source": "local"
+ },
+ {
+  "id": "c4f201c8-4686-4df7-a70e-f6f829ceb91c",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate Pod Timeout Issue",
+  "created_at": "2026-08-04T19:43:36.362Z",
+  "source": "local"
+ },
+ {
+  "id": "8d310c0b-300c-41d2-bbfa-8279d01c5316",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Implement Ster Scope",
+  "created_at": "2026-08-05T03:55:56.018Z",
+  "source": "local"
+ },
+ {
+  "id": "f594e439-073b-4b3c-bf73-3d9e1ec84eec",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Resolve ClusterRoleBinding Issues",
+  "created_at": "2026-08-05T04:11:51.937Z",
+  "source": "local"
+ },
+ {
+  "id": "8b43c1ec-98a5-46f4-903d-982ea9c28cef",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Fix ServiceMonitor Dry-Run Error",
+  "created_at": "2026-08-05T14:44:52.775Z",
+  "source": "local"
+ },
+ {
+  "id": "c1aacc52-26b0-419b-b6b4-ce4003dc232c",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/multi-service-previews",
+  "summary": "Debug ServiceMonitor Configuration",
+  "created_at": "2026-08-05T15:21:38.739Z",
+  "source": "local"
+ },
+ {
+  "id": "bf125c12-95f2-40d1-b59e-2dd3ec1ceb9f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/multi-service-previews",
+  "summary": "Fix Kustomize Build Errors",
+  "created_at": "2026-08-05T16:38:22.437Z",
+  "source": "local"
+ },
+ {
+  "id": "54b52306-2318-4cc4-8784-c1ddfeafd74f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Helm Upgrade Failure",
+  "created_at": "2026-08-06T14:38:52.748Z",
+  "source": "local"
+ },
+ {
+  "id": "f4a07faf-1a54-494a-956e-fa05210dc5cc",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "feat/create-new-rg-and-identity",
+  "summary": null,
+  "created_at": "2026-08-06T17:39:16.585Z",
+  "source": "local"
+ },
+ {
+  "id": "9c7a67d6-b7e4-461e-bb66-113fc6427ca0",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Deploy Permalinks Staging Update",
+  "created_at": "2026-08-07T14:03:31.137Z",
+  "source": "local"
+ },
+ {
+  "id": "162eaaa9-aa18-406f-9083-7c5158c2c153",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Find TF Code Color Extension",
+  "created_at": "2026-08-07T14:16:05.653Z",
+  "source": "local"
+ },
+ {
+  "id": "60e1b2a0-9835-438b-887a-836893a181b9",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Explain With Admin Option",
+  "created_at": "2026-08-07T16:01:56.105Z",
+  "source": "local"
+ },
+ {
+  "id": "eb1e5e68-38b4-4d22-8fca-c9bdb08d54c5",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Install VSCode Terraform Extension",
+  "created_at": "2026-08-07T16:50:05.803Z",
+  "source": "local"
+ },
+ {
+  "id": "d16732d9-223d-4bb4-8f19-c963a4a51ea5",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Investigate Azure Resource Group Issue",
+  "created_at": "2026-08-10T17:15:51.299Z",
+  "source": "local"
+ },
+ {
+  "id": "2b1eb171-e968-45f0-a3fc-b00408f71e6a",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Debug User Assigned Identity",
+  "created_at": "2026-08-11T14:34:23.493Z",
+  "source": "local"
+ },
+ {
+  "id": "cce51e44-cdb1-43d2-a6d5-598c10eb8128",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/multi-service-previews",
+  "summary": "Force Reconcile Kustomization Apps",
+  "created_at": "2026-08-11T15:07:17.868Z",
+  "source": "local"
+ },
+ {
+  "id": "db5127e7-f73e-43f0-a011-a3025da01e92",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Investigate CRD Schema Errors",
+  "created_at": "2026-08-11T15:14:28.111Z",
+  "source": "local"
+ },
+ {
+  "id": "862066c6-d8a0-46d3-8820-b7032e4517b0",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/cicd-workflows",
+  "branch": "main",
+  "summary": "Fix Kustomize Build Failures",
+  "created_at": "2026-08-11T16:05:44.570Z",
+  "source": "local"
+ },
+ {
+  "id": "8d9c562e-a503-4c2b-a2fc-bdc5f03a608c",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Fix Kustomize Build Errors",
+  "created_at": "2026-08-11T16:07:30.010Z",
+  "source": "local"
+ },
+ {
+  "id": "51ebff68-deef-4753-90de-25560159616f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Fix Kustomize Build Errors",
+  "created_at": "2026-08-11T16:19:51.028Z",
+  "source": "local"
+ },
+ {
+  "id": "fea331de-a7f3-4824-a8e0-7a21c32ecbac",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/docs",
+  "branch": "main",
+  "summary": "Uninstall Helm Release Stjudecloud Permalinks",
+  "created_at": "2026-08-11T18:19:40.231Z",
+  "source": "local"
+ },
+ {
+  "id": "8660da19-f952-47a8-b474-558c3db6d94b",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Review Annotations in Patch YAML",
+  "created_at": "2026-08-11T18:30:39.648Z",
+  "source": "local"
+ },
+ {
+  "id": "404c8574-c9dd-42bc-aeb5-07cff5996565",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "chore/remove-legacy-preview-templates-from-onboard-step",
+  "summary": "Retrieve Repository ID",
+  "created_at": "2026-08-11T19:04:12.050Z",
+  "source": "local"
+ },
+ {
+  "id": "439ba45d-ae17-4920-9e56-7f7f164aba2c",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot Resource Creation Issues",
+  "created_at": "2026-08-11T19:42:16.029Z",
+  "source": "local"
+ },
+ {
+  "id": "2402de0f-43e6-4d83-8ecc-168e3f3ca79d",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Debug Crossplane Repo Configuration",
+  "created_at": "2026-08-12T15:45:09.842Z",
+  "source": "local"
+ },
+ {
+  "id": "bd582481-3d84-498b-8c99-60e8bacd1cd6",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Query Environment Secrets in Stjudecloud",
+  "created_at": "2026-08-12T16:18:40.456Z",
+  "source": "local"
+ },
+ {
+  "id": "9a782e17-e764-456b-af38-a95dcce7d40f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/multi-service-previews",
+  "summary": "Patch Finalizer Command",
+  "created_at": "2026-08-12T17:58:18.048Z",
+  "source": "local"
+ },
+ {
+  "id": "c14d4e7d-acc1-4846-8b81-c45461b4fa01",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-08-12T18:05:08.518Z",
+  "source": "local"
+ },
+ {
+  "id": "3a9bc796-d1c7-4e6d-bb54-7c65cfce18ac",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": null,
+  "summary": "Resolve API Rate Limit Issue",
+  "created_at": "2026-08-12T18:05:30.573Z",
+  "source": "local"
+ },
+ {
+  "id": "86685085-1e89-492c-bede-a83e691ad275",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "chore/remove-legacy-preview-templates-from-onboard-step",
+  "summary": "Investigate Environment Creation Delay",
+  "created_at": "2026-08-12T19:18:02.461Z",
+  "source": "local"
+ },
+ {
+  "id": "0a226297-4bde-4b09-9242-762a2d36b66a",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "test/dont-merge",
+  "summary": "Create Cluster Image Table",
+  "created_at": "2026-08-12T20:35:38.803Z",
+  "source": "local"
+ },
+ {
+  "id": "d346f481-c8cd-4701-9bdd-55081a890bcd",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/docs",
+  "branch": "main",
+  "summary": "Patch Finalizer Command",
+  "created_at": "2026-08-13T20:21:07.183Z",
+  "source": "local"
+ },
+ {
+  "id": "e8d147aa-b6cb-4dd0-be1c-053ed5e455bb",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "ci/fix-preview-docker-build-paths",
+  "summary": "Review Flux Previews Setup",
+  "created_at": "2026-08-13T20:58:50.547Z",
+  "source": "local"
+ },
+ {
+  "id": "0a56e317-e04f-4b2c-8121-02ac892b734f",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "ci/fix-preview-docker-build-paths",
+  "summary": "Review Bot Deploy Workflow",
+  "created_at": "2026-08-14T17:54:28.701Z",
+  "source": "local"
+ },
+ {
+  "id": "0a4e671c-1388-45b6-9d32-5d6079d7f980",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "ci/fix-preview-docker-build-paths",
+  "summary": "Review Preview Build Job",
+  "created_at": "2026-08-14T18:40:22.400Z",
+  "source": "local"
+ },
+ {
+  "id": "764ca57c-c43b-47a7-81d2-775b726cc4f7",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "test/dont-merge",
+  "summary": "Investigate Nonprod Docker Build Workflow",
+  "created_at": "2026-08-14T19:13:05.292Z",
+  "source": "local"
+ },
+ {
+  "id": "2e867dc3-ff86-44a7-ab60-0a5da54498e8",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Resolve Branch Rebase Conflicts",
+  "created_at": "2026-08-14T20:17:07.870Z",
+  "source": "local"
+ },
+ {
+  "id": "2bfcd21f-ef41-44a8-ade4-71a780b8eb33",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-08-14T20:37:11.067Z",
+  "source": "local"
+ },
+ {
+  "id": "d0e8a288-c3f4-4aa8-b398-25526f00e844",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "main",
+  "summary": "Create PR for Platform-Onboard",
+  "created_at": "2026-08-14T20:37:49.660Z",
+  "source": "local"
+ },
+ {
+  "id": "3e23e1fe-f66c-4254-9c43-d2e68b614161",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": null,
+  "created_at": "2026-08-14T20:41:20.305Z",
+  "source": "local"
+ },
+ {
+  "id": "9de7e5b0-5704-42b8-a170-2c9068464ede",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Create Draft Pull Request",
+  "created_at": "2026-08-14T20:41:29.947Z",
+  "source": "local"
+ },
+ {
+  "id": "c43c9975-d797-4838-887d-6fdac5910852",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Resolve Kustomize Build Error",
+  "created_at": "2026-08-14T21:18:54.505Z",
+  "source": "local"
+ },
+ {
+  "id": "706bde4f-43e4-42fb-bb1a-d1e634b47a9d",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "chore/remove-legacy-preview-templates-from-onboard-step",
+  "summary": "Troubleshoot Kustomization Provisioning",
+  "created_at": "2026-08-14T23:16:15.668Z",
+  "source": "local"
+ },
+ {
+  "id": "7a020330-498c-4a88-b3cb-e252ead051be",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot Kustomization Provisioning",
+  "created_at": "2026-08-14T23:31:53.012Z",
+  "source": "local"
+ },
+ {
+  "id": "34962caf-ad5a-4c70-95ca-79afc12534de",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": null,
+  "summary": "Investigate Preview URL Health Issue",
+  "created_at": "2026-08-17T14:32:51.113Z",
+  "source": "local"
+ },
+ {
+  "id": "debbb93d-4559-46f9-b481-ea742eb3d671",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Implement Active Passive Failover",
+  "created_at": "2026-08-17T18:52:59.638Z",
+  "source": "local"
+ },
+ {
+  "id": "7212f7a1-bc60-4d4a-a3fd-ca526ba29b58",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/ychitest3",
+  "branch": "test/test",
+  "summary": null,
+  "created_at": "2026-08-17T19:33:22.780Z",
+  "source": "local"
+ },
+ {
+  "id": "3c4f0687-eafe-4378-a0d4-eea64e21de8b",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Resolve ExternalSecret Not Found",
+  "created_at": "2026-08-17T19:33:42.771Z",
+  "source": "local"
+ },
+ {
+  "id": "e863c317-1004-4129-81e0-b24036813ddf",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate Health Check Failures",
+  "created_at": "2026-08-17T19:55:42.718Z",
+  "source": "local"
+ },
+ {
+  "id": "55bc10d8-cc57-4964-90da-7c93d05d96e9",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Encode Identity ID",
+  "created_at": "2026-08-17T19:58:08.052Z",
+  "source": "local"
+ },
+ {
+  "id": "a9f4f4dd-8ec2-49db-8acc-07415aa10e82",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Explain Subscription Logic",
+  "created_at": "2026-08-17T20:39:00.200Z",
+  "source": "local"
+ },
+ {
+  "id": "5a5d30e7-3759-4a4c-9838-82dd95c8b043",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": null,
+  "summary": "Update Fields Based on Changes",
+  "created_at": "2026-08-18T14:58:56.533Z",
+  "source": "local"
+ },
+ {
+  "id": "93d59629-88a2-456e-9381-e8284c221eea",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Set Up AKS Cost Analysis",
+  "created_at": "2026-08-18T20:47:00.597Z",
+  "source": "local"
+ },
+ {
+  "id": "3b29a44b-36f2-491b-b30b-32ca945e8869",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "feat/update-service-workflow",
+  "summary": null,
+  "created_at": "2026-08-18T21:28:04.071Z",
+  "source": "local"
+ },
+ {
+  "id": "e47b3e12-4cc8-4d4b-be9b-50983fd7e293",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Implement Auth0 Proxy for Kubectl",
+  "created_at": "2026-08-18T23:29:06.593Z",
+  "source": "local"
+ },
+ {
+  "id": "1e689408-4456-42c2-b650-9cf4e7f8a42f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Explain GitHub Workflow Files",
+  "created_at": "2026-08-19T00:18:15.713Z",
+  "source": "local"
+ },
+ {
+  "id": "13806726-a85d-4b71-a884-912b25d2880e",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Implement Context Space Management",
+  "created_at": "2026-08-19T15:14:16.280Z",
+  "source": "local"
+ },
+ {
+  "id": "b80962c6-08a8-4bf6-b870-6f67df149a5a",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Investigate Kustomization Path Error",
+  "created_at": "2026-08-19T15:48:57.323Z",
+  "source": "local"
+ },
+ {
+  "id": "964eb148-2c6e-406e-8aed-af9342ebb0e1",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Investigate Version List Error",
+  "created_at": "2026-08-19T16:36:35.717Z",
+  "source": "local"
+ },
+ {
+  "id": "5bdc83eb-af82-4afe-a49e-2723e46a3995",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "chore/remove-deprecated-files-from-staging-apps",
+  "summary": "Create Debug Pod for ACR",
+  "created_at": "2026-08-19T17:05:22.139Z",
+  "source": "local"
+ },
+ {
+  "id": "217e9e7f-51b2-4543-9dc6-07535c93153b",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot ACR Access Issues",
+  "created_at": "2026-08-19T17:37:49.587Z",
+  "source": "local"
+ },
+ {
+  "id": "fc2b76da",
+  "agent": "Copilot Coding Agent",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-08-19T19:22:37Z",
+  "source": "cloud"
+ },
+ {
+  "id": "0dadb434-044e-4928-91bc-96743f3a4362",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot GitHub Actions Error",
+  "created_at": "2026-08-19T20:23:31.832Z",
+  "source": "local"
+ },
+ {
+  "id": "00a4187e-ad3c-47be-9e7c-bf21d5407365",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-08-19T21:10:02.465Z",
+  "source": "local"
+ },
+ {
+  "id": "0410532b-4001-42cb-8ae3-f295e0de4207",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Fix Kustomize Build Errors",
+  "created_at": "2026-08-19T21:12:16.190Z",
+  "source": "local"
+ },
+ {
+  "id": "634f75c8-84ae-4fd8-89d0-d5d145047901",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Create Image Tag and Push",
+  "created_at": "2026-08-19T21:20:42.465Z",
+  "source": "local"
+ },
+ {
+  "id": "1dc4cce3-a952-4721-a622-0b4485f1ec09",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "main",
+  "summary": "Create PR from Platform-Onboard",
+  "created_at": "2026-08-20T14:51:32.963Z",
+  "source": "local"
+ },
+ {
+  "id": "3c31908c",
+  "agent": "Copilot Coding Agent",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-08-20T18:12:55Z",
+  "source": "cloud"
+ },
+ {
+  "id": "021fbb81-fb63-43d4-86f1-5642fa54ef1a",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "test/do-not-merge",
+  "summary": "Resolve PHP-FPM Configuration Errors",
+  "created_at": "2026-08-20T18:28:46.981Z",
+  "source": "local"
+ },
+ {
+  "id": "9120ea98-a134-4084-9b5e-1c81bc795ebe",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/cicd-workflows",
+  "branch": "main",
+  "summary": "Troubleshoot PHP-FPM Configuration",
+  "created_at": "2026-08-20T19:52:58.762Z",
+  "source": "local"
+ },
+ {
+  "id": "2ecfd95c-7a6c-4fa9-8ad6-2f22c8bc29ac",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": "Resolve Helm Install Timeout",
+  "created_at": "2026-08-20T21:54:12.467Z",
+  "source": "local"
+ },
+ {
+  "id": "0eb85858-3f8d-40a6-a0fe-408123b6d14f",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": "Investigate Pod Origin",
+  "created_at": "2026-08-20T22:19:58.244Z",
+  "source": "local"
+ },
+ {
+  "id": "e1931420-6fe6-4156-bbc8-4450b79d8b6e",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": "Compare Helm Values for Viz",
+  "created_at": "2026-08-21T01:34:38.613Z",
+  "source": "local"
+ },
+ {
+  "id": "aa4ce5bb-724d-46cf-9c43-9dbedca9a078",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Enhance Monitoring and Observability",
+  "created_at": "2026-08-21T02:03:57.053Z",
+  "source": "local"
+ },
+ {
+  "id": "6a4db728-d074-4ee1-b53c-30ff5cdcfff1",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-08-21T02:43:50.596Z",
+  "source": "local"
+ },
+ {
+  "id": "87b41b78-a278-47d2-a4e9-141f4146da3b",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Enhance Developer Platform Goals",
+  "created_at": "2026-08-21T02:44:04.090Z",
+  "source": "local"
+ },
+ {
+  "id": "32de6e37-1e23-4a9c-9ec9-c7de69be5b85",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Patch Finalizers for Resources",
+  "created_at": "2026-08-21T13:28:22.359Z",
+  "source": "local"
+ },
+ {
+  "id": "08196a6b-3d1b-4989-b929-9babb219686f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Pods Init State",
+  "created_at": "2026-08-21T13:30:07.645Z",
+  "source": "local"
+ },
+ {
+  "id": "eede4410-5728-4613-b420-019f8a1de4ff",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Helm Uninstall Command for Viz-PR-712",
+  "created_at": "2026-08-21T14:00:57.267Z",
+  "source": "local"
+ },
+ {
+  "id": "f3342667-83c3-473f-a806-cf80207609ff",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Delete Helm Release",
+  "created_at": "2026-08-21T14:02:40.312Z",
+  "source": "local"
+ },
+ {
+  "id": "12effae6-125d-4b92-8b14-08881c25a7d1",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/helm-charts",
+  "branch": "feat/add-cnpg-dependency",
+  "summary": "Add Cnpg Dependency to Laravel Chart",
+  "created_at": "2026-08-21T19:48:45.405Z",
+  "source": "local"
+ },
+ {
+  "id": "359b7f43-ccb9-4a18-a69b-63425fed9ae7",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/helm-charts",
+  "branch": "main",
+  "summary": "Update Helm Configurations for PostgreSQL",
+  "created_at": "2026-08-21T19:53:41.458Z",
+  "source": "local"
+ },
+ {
+  "id": "2bdcf38d-d244-44b5-9440-4a75545c2d01",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/helm-charts",
+  "branch": "main",
+  "summary": "Verify Configuration and Syntax",
+  "created_at": "2026-08-21T21:48:58.276Z",
+  "source": "local"
+ },
+ {
+  "id": "36c08917-ba00-4cd5-93c6-d96a7bb759d2",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": null,
+  "created_at": "2026-08-24T15:31:01.706Z",
+  "source": "local"
+ },
+ {
+  "id": "87eb49e8-eea9-4fc1-8e46-83ae81ba4356",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/helm-charts",
+  "branch": "main",
+  "summary": "Analyze Database Configuration Logic",
+  "created_at": "2026-08-24T22:19:23.284Z",
+  "source": "local"
+ },
+ {
+  "id": "ffa483bd-3ef0-4e2f-ba21-72a1a93658ee",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "refactor/overlays",
+  "summary": "Push Changes to Platform-Onboard",
+  "created_at": "2026-08-25T02:09:58.685Z",
+  "source": "local"
+ },
+ {
+  "id": "81df1db0-9ecb-49e8-865a-1d95a6aed850",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Create Service Account",
+  "created_at": "2026-08-25T20:37:56.260Z",
+  "source": "local"
+ },
+ {
+  "id": "e4592135-8608-40da-9f8c-e9d6f35aae67",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Determine Service Account Name",
+  "created_at": "2026-08-25T20:39:12.957Z",
+  "source": "local"
+ },
+ {
+  "id": "e1582ad5-640f-408c-84a1-e0d7cfa3c045",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Run Terraform Apply for Staging",
+  "created_at": "2026-08-25T20:56:53.531Z",
+  "source": "local"
+ },
+ {
+  "id": "5c9a9178-3175-4ea6-b5e7-cac1c6bc7ec8",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "cd ..",
+  "created_at": "2026-08-25T21:42:52.903Z",
+  "source": "local"
+ },
+ {
+  "id": "3b197e02-2184-4636-97ad-5b007a006488",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Explain Dapr Usage",
+  "created_at": "2026-08-25T21:43:44.795Z",
+  "source": "local"
+ },
+ {
+  "id": "93ece4f0-8d2f-455c-b6ba-b683a6e9d9bf",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Genomics Platform Architecture",
+  "created_at": "2026-08-26T00:51:25.394Z",
+  "source": "local"
+ },
+ {
+  "id": "92a2530e-33a5-4e9a-b61e-af533edd2fa4",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": "Uninstall Stjudecloud Viz Chart",
+  "created_at": "2026-08-26T02:46:20.243Z",
+  "source": "local"
+ },
+ {
+  "id": "070ec616-1e37-4725-8707-82e6165ba4a5",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": "Uninstall Helm Release Issues",
+  "created_at": "2026-08-26T02:47:57.310Z",
+  "source": "local"
+ },
+ {
+  "id": "dc61bd4f-f599-45d7-83d8-21903adb0b5e",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Helm Upgrade Failures",
+  "created_at": "2026-08-26T02:58:58.275Z",
+  "source": "local"
+ },
+ {
+  "id": "ac89d779-0087-4632-9e96-acc68d284552",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot ConfigMap Not Found",
+  "created_at": "2026-08-26T03:56:56.866Z",
+  "source": "local"
+ },
+ {
+  "id": "cbb460fe-e860-4821-959f-a9ef769f2997",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Genomics Platform Deployments",
+  "created_at": "2026-08-26T13:53:32.552Z",
+  "source": "local"
+ },
+ {
+  "id": "b7ba05b9-e772-47c7-9a96-0bed5c6e0549",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "feat/multi-service-previews",
+  "summary": "Debug Async Update Failure",
+  "created_at": "2026-08-26T15:32:53.074Z",
+  "source": "local"
+ },
+ {
+  "id": "83fa8dc3-97d2-4abf-b286-d1e5ce67fa2c",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-08-26T16:47:08.456Z",
+  "source": "local"
+ },
+ {
+  "id": "18dc3c17-9f32-4f3b-95f7-e11c7a10774d",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Datadog Cloud Security",
+  "created_at": "2026-08-26T17:33:16.004Z",
+  "source": "local"
+ },
+ {
+  "id": "3e5adcaf-608f-4fda-82e1-9f64cc40835a",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": null,
+  "created_at": "2026-08-26T18:17:28.825Z",
+  "source": "local"
+ },
+ {
+  "id": "9a5223b1-7dd0-4523-97cf-5c998183569e",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot ConfigMap Resolution",
+  "created_at": "2026-08-26T18:17:41.755Z",
+  "source": "local"
+ },
+ {
+  "id": "dcd5cb27-df29-4167-abc6-ae5503452438",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot Terminating Namespaces",
+  "created_at": "2026-08-27T17:40:50.794Z",
+  "source": "local"
+ },
+ {
+  "id": "180e0567-bf85-44f0-bf00-eb2aa33e7a83",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Fix Resource Graph Error",
+  "created_at": "2026-08-27T18:01:27.984Z",
+  "source": "local"
+ },
+ {
+  "id": "dc9b5c7d-d8f6-4fdc-91da-3b7a88f15186",
+  "agent": "Copilot CLI",
+  "repository": "kubernetes-sigs/kro",
+  "branch": "main",
+  "summary": "Fix Resource Graph Error",
+  "created_at": "2026-08-27T18:18:57.600Z",
+  "source": "local"
+ },
+ {
+  "id": "0914cbce-158b-4766-a7d5-d60976f623dc",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-08-27T19:03:31.357Z",
+  "source": "local"
+ },
+ {
+  "id": "9a525894-241b-4fd1-a304-3568bfba51d7",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Investigate SVS File Upload Location",
+  "created_at": "2026-08-27T19:12:58.785Z",
+  "source": "local"
+ },
+ {
+  "id": "6014a6fe-df00-43e0-802a-d6efbd3cb96b",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Install Azure Data Studio on macOS",
+  "created_at": "2026-08-27T20:11:28.733Z",
+  "source": "local"
+ },
+ {
+  "id": "289ba166-81e2-4d97-bc2d-068f4cc334aa",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Database Connection Error",
+  "created_at": "2026-08-27T20:13:02.548Z",
+  "source": "local"
+ },
+ {
+  "id": "3457f5a6-149e-47b2-acc7-761bc9f93052",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": null,
+  "created_at": "2026-08-27T21:31:30.151Z",
+  "source": "local"
+ },
+ {
+  "id": "e5b31694-b92e-45cb-80f9-d695c4fb244f",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "feat/add-ychi-to-slidesearch-readonly-group",
+  "summary": null,
+  "created_at": "2026-08-27T21:31:56.992Z",
+  "source": "local"
+ },
+ {
+  "id": "acfd7252-23ee-4e74-843e-f28328966176",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Viz Staging Issues",
+  "created_at": "2026-08-27T21:32:10.259Z",
+  "source": "local"
+ },
+ {
+  "id": "08543ce5-dba8-4e82-ab13-ada950e5ee13",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Permalinks Deployment Failure",
+  "created_at": "2026-08-27T21:32:48.499Z",
+  "source": "local"
+ },
+ {
+  "id": "0c52d818-7d61-41d2-adc2-317b3243821d",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Review Deploy Preview Workflow",
+  "created_at": "2026-08-28T14:20:40.918Z",
+  "source": "local"
+ },
+ {
+  "id": "cfad6b39-faa7-498d-ac27-a8cbaf3df5fe",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "feat/add-dev-platform-for-slide-processing",
+  "summary": "Summarize Pull Request Changes",
+  "created_at": "2026-08-28T16:52:05.799Z",
+  "source": "local"
+ },
+ {
+  "id": "f6add219-1377-45de-a7ba-f494974986ef",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "platform-onboard",
+  "summary": "Retrieve Container Logs",
+  "created_at": "2026-08-28T18:37:38.346Z",
+  "source": "local"
+ },
+ {
+  "id": "5239d77d-3e36-4117-83df-f1ab43bdadb6",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Patch Missing Service Value",
+  "created_at": "2026-08-28T18:50:01.654Z",
+  "source": "local"
+ },
+ {
+  "id": "c19498d0-6d0b-46a1-bdb0-df229dcaf5d4",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Identify Resources Blocking Namespace Deletion",
+  "created_at": "2026-08-28T18:52:24.455Z",
+  "source": "local"
+ },
+ {
+  "id": "cda55a43-69c4-4777-a482-96d96ec570ad",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Get Storage Account Details",
+  "created_at": "2026-08-28T19:22:00.011Z",
+  "source": "local"
+ },
+ {
+  "id": "69d6d5fb-6167-4903-bd42-75aff2cfd61e",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Increase GPU Quota for Nonprod",
+  "created_at": "2026-08-28T21:24:51.810Z",
+  "source": "local"
+ },
+ {
+  "id": "488f93f0-84e4-4085-a622-caf09fd3abdc",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-08-31T14:51:12.410Z",
+  "source": "local"
+ },
+ {
+  "id": "7a3fd67c-627a-4cbe-9001-fc5964c8bd15",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-08-31T14:51:46.577Z",
+  "source": "local"
+ },
+ {
+  "id": "b9a0980a-182d-4bf4-813c-28939d2c202d",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Review IP Groups and Firewall Rules",
+  "created_at": "2026-08-31T14:52:52.965Z",
+  "source": "local"
+ },
+ {
+  "id": "9010ddea-d656-45a4-a524-87c968d868a0",
+  "agent": "Copilot CLI",
+  "repository": "markdjones82/CKA-PREP-2025-v2",
+  "branch": "custom-main",
+  "summary": "Organize Questions by Category",
+  "created_at": "2026-08-31T20:22:52.497Z",
+  "source": "local"
+ },
+ {
+  "id": "6584ad52-b67f-4c24-b569-211c494cba95",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/helm-charts",
+  "branch": "main",
+  "summary": "exut",
+  "created_at": "2026-09-01T15:27:00.641Z",
+  "source": "local"
+ },
+ {
+  "id": "59adc6b3-a537-440a-8a4b-37a4c40dd337",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Configure Redis Database for Deployments",
+  "created_at": "2026-09-01T15:27:10.901Z",
+  "source": "local"
+ },
+ {
+  "id": "02b52bab-bf19-4633-9e2f-4ba67f2c801f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Fix Oh-My-Zsh Plugins",
+  "created_at": "2026-09-01T15:41:44.586Z",
+  "source": "local"
+ },
+ {
+  "id": "3c2fdf43-6a1b-496b-984e-457fa7329372",
+  "agent": "Copilot CLI",
+  "repository": "markdjones82/CKA-PREP-2025-v2",
+  "branch": "custom-main",
+  "summary": "Resolve Azure Login Issues",
+  "created_at": "2026-09-01T15:47:46.577Z",
+  "source": "local"
+ },
+ {
+  "id": "8690f66c-3418-4cdf-b1e7-1448b732484d",
+  "agent": "Copilot CLI",
+  "repository": "markdjones82/CKA-PREP-2025-v2",
+  "branch": "custom-main",
+  "summary": "Update File Paths in Validate.sh",
+  "created_at": "2026-09-01T20:51:00.396Z",
+  "source": "local"
+ },
+ {
+  "id": "38aefe7b-fc9f-466b-894b-c6b83377ef8a",
+  "agent": "Copilot CLI",
+  "repository": "markdjones82/CKA-PREP-2025-v2",
+  "branch": "custom-main",
+  "summary": "Validate CRDs Configuration",
+  "created_at": "2026-09-01T20:54:52.826Z",
+  "source": "local"
+ },
+ {
+  "id": "fe946f16-9b5c-4fa8-bf7c-8e0cd94a25b6",
+  "agent": "Copilot CLI",
+  "repository": "markdjones82/CKA-PREP-2025-v2",
+  "branch": "custom-main",
+  "summary": "Investigate Validate.sh Failure",
+  "created_at": "2026-09-02T03:06:21.510Z",
+  "source": "local"
+ },
+ {
+  "id": "75c4a70c-ed5e-4de0-9a73-9d41b85a0b45",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "main",
+  "summary": "Create PR To Revert Last Commit",
+  "created_at": "2026-09-02T21:16:12.004Z",
+  "source": "local"
+ },
+ {
+  "id": "64768fd2",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-09-03T17:04:52.789Z",
+  "source": "cloud"
+ },
+ {
+  "id": "93f64267",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-09-03T17:09:52.262Z",
+  "source": "cloud"
+ },
+ {
+  "id": "554b4bc1",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-09-03T17:12:09.028Z",
+  "source": "cloud"
+ },
+ {
+  "id": "bf83f0f5",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-09-03T19:12:27.191Z",
+  "source": "cloud"
+ },
+ {
+  "id": "4dc06ea4-7c4a-4933-935b-5e1b2ca67fbc",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": null,
+  "summary": "Review CORS Configuration Migration",
+  "created_at": "2026-09-03T19:51:08.424Z",
+  "source": "local"
+ },
+ {
+  "id": "8f038254-441d-4d24-87be-eb1ebd9ad4d4",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/helm-charts",
+  "branch": "platform-onboard",
+  "summary": "Troubleshoot Preview Deploy Issues",
+  "created_at": "2026-09-04T14:14:32.542Z",
+  "source": "local"
+ },
+ {
+  "id": "880b85a8-f081-480b-a20b-8e5e63698738",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Find Azure Service Principal Name",
+  "created_at": "2026-09-04T19:16:38.114Z",
+  "source": "local"
+ },
+ {
+  "id": "551fe311-bbaf-44bf-924b-4ac22c9ebac1",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Deployment Logic",
+  "created_at": "2026-09-08T20:45:44.680Z",
+  "source": "local"
+ },
+ {
+  "id": "f0ed5893-9066-46bb-ae6f-686e49e8a23e",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": null,
+  "created_at": "2026-09-09T16:35:06.211Z",
+  "source": "local"
+ },
+ {
+  "id": "b2f4ca4e-ac35-4379-a20d-8c8cd82eee61",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Understand Sources Block in HelmRelease",
+  "created_at": "2026-09-09T16:54:12.312Z",
+  "source": "local"
+ },
+ {
+  "id": "b6b9413c-3eb4-42ef-8d01-0f0447967fcf",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "platform-onboard",
+  "summary": "Troubleshoot Helm Release Stuck",
+  "created_at": "2026-09-09T17:21:37.235Z",
+  "source": "local"
+ },
+ {
+  "id": "c2078b58-e0f8-4c8e-b084-1ee2cf2dc273",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Setup Preview Deploy Workflow",
+  "created_at": "2026-09-09T17:35:57.095Z",
+  "source": "local"
+ },
+ {
+  "id": "80e27ee7-250e-4176-9d37-56e1a4949c74",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Setup Preview Deploy Workflow",
+  "created_at": "2026-09-09T17:39:48.259Z",
+  "source": "local"
+ },
+ {
+  "id": "c5816772-9f0d-40a3-9257-68e92ae6f53f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Discuss TcpRoute Usage",
+  "created_at": "2026-09-09T18:41:23.849Z",
+  "source": "local"
+ },
+ {
+  "id": "7ea9cfdc-eaa0-4e60-a16a-05f2618ea2a9",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Fix Permalinks App Dry-Run",
+  "created_at": "2026-09-09T19:03:08.020Z",
+  "source": "local"
+ },
+ {
+  "id": "dc317e8d-041a-4c25-84e2-ca7d975bac0b",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Troubleshoot Preview Deployment Comments",
+  "created_at": "2026-09-09T20:21:56.933Z",
+  "source": "local"
+ },
+ {
+  "id": "1d89fc88-6068-4dee-8bb9-cffdd501a7f3",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/cicd-workflows",
+  "branch": null,
+  "summary": "Troubleshoot Preview Deployment Comments",
+  "created_at": "2026-09-09T20:31:15.724Z",
+  "source": "local"
+ },
+ {
+  "id": "d8ee4690-98f2-42eb-bbd1-9f1aa40d77df",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": null,
+  "summary": "Explain DNS Convention for WARP",
+  "created_at": "2026-09-09T20:38:11.596Z",
+  "source": "local"
+ },
+ {
+  "id": "1a4096d0-70f5-475b-9b2b-8c7f6721d648",
+  "agent": "Copilot CLI",
+  "repository": "port-labs/script-examples",
+  "branch": "main",
+  "summary": "Port Deprecation Migration Guide",
+  "created_at": "2026-09-10T14:45:08.047Z",
+  "source": "local"
+ },
+ {
+  "id": "ecb583ff-c6cd-4fe6-82c6-8fee77ace105",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": null,
+  "summary": "Implement Cloudflare Load Balancing",
+  "created_at": "2026-09-10T18:52:37.820Z",
+  "source": "local"
+ },
+ {
+  "id": "3fe77932-396a-475e-ad2c-ea737cb4a385",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate Terminating Repos",
+  "created_at": "2026-09-11T16:15:42.091Z",
+  "source": "local"
+ },
+ {
+  "id": "3c725841-4fd4-4f5e-affd-6a95da9d2636",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-09-11T16:28:55.623Z",
+  "source": "local"
+ },
+ {
+  "id": "30d70584-0c4b-452a-b045-7c282fb1e08d",
+  "agent": "Copilot CLI",
+  "repository": "crossplane-contrib/function-kro",
+  "branch": null,
+  "summary": "Investigate Namespace Deletion Issue",
+  "created_at": "2026-09-11T16:29:07.770Z",
+  "source": "local"
+ },
+ {
+  "id": "b81cc1c1-a72e-4a30-b31e-7adaac2859c9",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Query And Delete Empty Namespaces",
+  "created_at": "2026-09-11T20:27:50.960Z",
+  "source": "local"
+ },
+ {
+  "id": "9a34eb21-5239-409c-b555-5baf9dae12ff",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": null,
+  "summary": "Explain NGINX Ingress Annotations",
+  "created_at": "2026-09-14T15:22:10.643Z",
+  "source": "local"
+ },
+ {
+  "id": "e42e6b7a-22ce-4fd9-8828-9defe8422eba",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Update Crossplane Definitions",
+  "created_at": "2026-09-16T14:22:45.010Z",
+  "source": "local"
+ },
+ {
+  "id": "26de864e-0b3a-4c74-b1f1-48cbf89d12c9",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Create Production Environment Setup",
+  "created_at": "2026-09-16T15:29:07.186Z",
+  "source": "local"
+ },
+ {
+  "id": "2d018854-edf7-4957-962d-e486364dca96",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Begin Learning Go Programming",
+  "created_at": "2026-09-17T02:58:30.982Z",
+  "source": "local"
+ },
+ {
+  "id": "1f197e71-7df4-4e39-be7f-dbae3ec24e8c",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Understand Azure Container Registry Naming",
+  "created_at": "2026-09-17T03:21:39.171Z",
+  "source": "local"
+ },
+ {
+  "id": "9744ca69-97ef-4942-b9f2-a99e63e1e50d",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "feat/add-domains-to-prod",
+  "summary": "Retrieve Environment Secrets",
+  "created_at": "2026-09-17T15:13:53.506Z",
+  "source": "local"
+ },
+ {
+  "id": "428a87f5-62a8-40f0-a214-b9694898c77d",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "feat/add-domains-to-prod",
+  "summary": null,
+  "created_at": "2026-09-17T18:38:02.628Z",
+  "source": "local"
+ },
+ {
+  "id": "8ec0f22d-3e71-4f9e-a3d1-2ff3bb745168",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "refactor/abstract-v1alpha2-app-claim-from-azure-resources",
+  "summary": "Remove Onboard.Enabled from V1Alpha2",
+  "created_at": "2026-09-18T16:21:23.985Z",
+  "source": "local"
+ },
+ {
+  "id": "fa98f41b-bb53-4649-a948-6b3b8f7b2633",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Encrypt Helmrelease Secret Values",
+  "created_at": "2026-09-21T15:44:19.570Z",
+  "source": "local"
+ },
+ {
+  "id": "d0c254e4-7876-4136-ad08-5cfd37d74886",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Understand NameOverride vs FullNameOverride",
+  "created_at": "2026-09-21T15:58:01.233Z",
+  "source": "local"
+ },
+ {
+  "id": "f9070fe3-9fa9-4cd5-977f-404bf8f7ca20",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Debug Crossplane Resource Composition",
+  "created_at": "2026-09-22T16:58:02.750Z",
+  "source": "local"
+ },
+ {
+  "id": "dd5cea70-3e49-4f64-9910-00e0024f5171",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Patch Finalizers for Deletion",
+  "created_at": "2026-09-22T20:45:34.143Z",
+  "source": "local"
+ },
+ {
+  "id": "e79ddf76-fad0-47b6-91c7-71cca365fb57",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-09-22T20:58:01.776Z",
+  "source": "local"
+ },
+ {
+  "id": "385a13dc-6c08-431e-b8b1-59b14495c852",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Add Terraform Cluster Provider Config",
+  "created_at": "2026-09-22T21:15:35.799Z",
+  "source": "local"
+ },
+ {
+  "id": "418faa03-4c5e-4d72-869d-2d0f05378fed",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Suspend Helm Releases in Clusters",
+  "created_at": "2026-09-22T22:05:34.644Z",
+  "source": "local"
+ },
+ {
+  "id": "cc1911b7-12c4-4fd7-9a0c-650331c9a8f9",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Pause Helm Release Alerts",
+  "created_at": "2026-09-22T22:16:08.801Z",
+  "source": "local"
+ },
+ {
+  "id": "b712d829-7f9d-45f9-9f3e-a11fd6f2c45d",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Resolve Resource Group Deletion Issue",
+  "created_at": "2026-09-23T15:33:21.270Z",
+  "source": "local"
+ },
+ {
+  "id": "98358a9d-9e7c-465c-bb0a-da15cd4debab",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "platform-onboard",
+  "summary": "Debug ServiceMonitor Composition",
+  "created_at": "2026-09-23T15:41:40.987Z",
+  "source": "local"
+ },
+ {
+  "id": "00c0f6e9-5c68-4fc5-b194-9a85d9273c95",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot FluxCD Cluster Issue",
+  "created_at": "2026-09-23T15:44:21.296Z",
+  "source": "local"
+ },
+ {
+  "id": "69f37be8-6a50-4f31-8a61-ca85eb74f216",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-09-23T16:14:56.737Z",
+  "source": "local"
+ },
+ {
+  "id": "f28250d1-52e9-4169-be8b-535970296abb",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-09-23T17:19:47.385Z",
+  "source": "local"
+ },
+ {
+  "id": "2284826f-6b6f-47d1-acb8-d5093e4bfe22",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": "List Composition Revisions Chronologically",
+  "created_at": "2026-09-23T20:11:46.395Z",
+  "source": "local"
+ },
+ {
+  "id": "7672bd39-005c-4491-a562-575abecd404d",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Resolve ConfigMap Chart Issues",
+  "created_at": "2026-09-24T15:02:36.392Z",
+  "source": "local"
+ },
+ {
+  "id": "a942bc49-c092-45ab-9809-68e8549f9711",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Deployment Configurations",
+  "created_at": "2026-09-24T15:02:53.593Z",
+  "source": "local"
+ },
+ {
+  "id": "febb788e-571f-4e14-92e1-546381ccf773",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": null,
+  "created_at": "2026-09-24T15:18:48.465Z",
+  "source": "local"
+ },
+ {
+  "id": "d71f7d79-860a-4449-ae78-fc494f8a436b",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Order Composition Revisions By Time",
+  "created_at": "2026-09-24T15:20:06.078Z",
+  "source": "local"
+ },
+ {
+  "id": "f5f1ac2f-8501-463c-8211-afea927c4977",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "platform-onboard",
+  "summary": "Debug Helm Upgrade Failure",
+  "created_at": "2026-09-24T15:49:09.019Z",
+  "source": "local"
+ },
+ {
+  "id": "3d71f5aa-3330-4a76-bf96-934dce75c525",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "feat/remove-deprecated-v2-UAI-and-RG-from-app-core",
+  "summary": null,
+  "created_at": "2026-09-24T16:53:32.971Z",
+  "source": "local"
+ },
+ {
+  "id": "72070d2f-9ceb-484f-9464-f11eb7d60059",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Resolve Helm Upgrade Failures",
+  "created_at": "2026-09-24T17:12:50.872Z",
+  "source": "local"
+ },
+ {
+  "id": "345d88da-7037-4ab0-b3b9-316dff34def5",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Configure Permalinks App Secrets",
+  "created_at": "2026-09-24T19:09:47.391Z",
+  "source": "local"
+ },
+ {
+  "id": "efc0438f-87a6-4d24-a6f8-8d612528f09c",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-09-24T19:15:02.047Z",
+  "source": "local"
+ },
+ {
+  "id": "b4c23708-c00b-4a7b-be84-7b460f27b1da",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate Missing Key Vault URL",
+  "created_at": "2026-09-24T19:15:13.655Z",
+  "source": "local"
+ },
+ {
+  "id": "aaec7b8f-f3a0-4860-b707-7143afb45075",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Helm Release Failure",
+  "created_at": "2026-09-24T19:38:20.206Z",
+  "source": "local"
+ },
+ {
+  "id": "5f3de8e4-4139-4386-8b22-fab7cf33e5ba",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Debug Kustomization Failure",
+  "created_at": "2026-09-24T19:47:50.639Z",
+  "source": "local"
+ },
+ {
+  "id": "7df53e3c-d04a-4ad1-9812-23c3c28f9637",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/docs",
+  "branch": "main",
+  "summary": "Troubleshoot Helm Releases Failure",
+  "created_at": "2026-09-24T20:04:02.142Z",
+  "source": "local"
+ },
+ {
+  "id": "d4a11e9e-f143-43a9-87bb-206e7850c702",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "build/bump-permalinks-app-core-2.24.3",
+  "summary": "Setup Federated Credential Subject",
+  "created_at": "2026-09-24T20:37:59.620Z",
+  "source": "local"
+ },
+ {
+  "id": "3171f43e-f9c6-44c3-9352-e98464f9e39a",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Crossplane Azure Configuration",
+  "created_at": "2026-09-25T14:04:47.660Z",
+  "source": "local"
+ },
+ {
+  "id": "55647657-9933-4181-b894-911315c6fcc9",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "refactor/modify-app-claims",
+  "summary": "Investigate ServiceMonitor States",
+  "created_at": "2026-09-25T16:09:01.131Z",
+  "source": "local"
+ },
+ {
+  "id": "348f30de-6d31-43d0-88ed-938b506dfabf",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Remove Validation Checks for App",
+  "created_at": "2026-09-25T16:45:37.080Z",
+  "source": "local"
+ },
+ {
+  "id": "45ab256b-c216-4cb7-86a3-0005922aec69",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "fix/deprecate-validation-rules-and-fields",
+  "summary": "Troubleshoot Helm Rollback Failure",
+  "created_at": "2026-09-25T17:37:35.756Z",
+  "source": "local"
+ },
+ {
+  "id": "b390264e-7eb4-4a49-a5df-eb29ac2ad8f0",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Fix Dry-Run Failure for Permalinks App",
+  "created_at": "2026-09-25T19:25:55.975Z",
+  "source": "local"
+ },
+ {
+  "id": "d684401a-88c3-4403-905f-062372339859",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": null,
+  "created_at": "2026-09-25T20:17:57.790Z",
+  "source": "local"
+ },
+ {
+  "id": "ef066719-8347-4df5-9b83-8aa57aa5fad5",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Review API Composition for Merging",
+  "created_at": "2026-09-25T20:33:07.953Z",
+  "source": "local"
+ },
+ {
+  "id": "c652d031-aa07-4668-9777-043400f05472",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Suspend Helm Releases",
+  "created_at": "2026-09-25T21:04:01.214Z",
+  "source": "local"
+ },
+ {
+  "id": "fb6d8c44-acdc-4404-bceb-acfee3ef2b0a",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Configure Slack Alerts for Helm",
+  "created_at": "2026-09-26T02:54:46.938Z",
+  "source": "local"
+ },
+ {
+  "id": "2549645f-a5f5-4aa9-86a9-1fb7c461d405",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Store Secret in Azure CLI",
+  "created_at": "2026-09-26T03:18:02.096Z",
+  "source": "local"
+ },
+ {
+  "id": "c4de7149-626b-4ed8-b5e3-5aa1872fc432",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot Pod Init State",
+  "created_at": "2026-09-26T03:29:22.518Z",
+  "source": "local"
+ },
+ {
+  "id": "64cbe9d8-539c-4890-b935-b003509d8a9f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Troubleshoot Pod Failures",
+  "created_at": "2026-09-28T14:50:27.041Z",
+  "source": "local"
+ },
+ {
+  "id": "644baf8d-3f72-4e18-a51f-d5ae6630f245",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "feat/add-alertmanager-to-dedoup-helmrelease-alerts",
+  "summary": "Remove Duplicate Alert Logic",
+  "created_at": "2026-09-28T14:58:52.501Z",
+  "source": "local"
+ },
+ {
+  "id": "c1cec952-f889-4ac3-a74a-270fbd5af68f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "feat/add-alertmanager-to-dedoup-helmrelease-alerts",
+  "summary": "Activate Incoming Webhooks",
+  "created_at": "2026-09-28T15:24:40.619Z",
+  "source": "local"
+ },
+ {
+  "id": "0d069f8d-d639-46ea-a4a1-39ae2480c7e6",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Update Viz-App Service Account",
+  "created_at": "2026-09-28T15:56:09.154Z",
+  "source": "local"
+ },
+ {
+  "id": "5ec1e7a9-5f7a-4708-a2a8-5c427cf7acd8",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "feat/route-spoke-cluster-release-notifications-through-alert-manager",
+  "summary": "Update Service Account Client-ID",
+  "created_at": "2026-09-28T17:02:29.590Z",
+  "source": "local"
+ },
+ {
+  "id": "ffba072a-ce72-443d-a4de-14b9996f86c5",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate Helm Upgrade Failure",
+  "created_at": "2026-09-28T19:50:51.941Z",
+  "source": "local"
+ },
+ {
+  "id": "aeb402b4-8f2c-4361-9825-fb368e64dbec",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate Pending Pods",
+  "created_at": "2026-09-28T20:52:49.570Z",
+  "source": "local"
+ },
+ {
+  "id": "88b4a9ed-8265-4dc1-b5c3-37883da69f93",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Check Pods Per User Node",
+  "created_at": "2026-09-28T21:14:08.845Z",
+  "source": "local"
+ },
+ {
+  "id": "7d4afdb2-c276-4957-afc6-103413a6e7fd",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Stop Python Virtual Environment",
+  "created_at": "2026-09-29T15:10:48.418Z",
+  "source": "local"
+ },
+ {
+  "id": "2fc8cca1-a3ae-4513-8701-4b86efd7df19",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Explore BridgeLink Features",
+  "created_at": "2026-09-29T20:22:45.753Z",
+  "source": "local"
+ },
+ {
+  "id": "70e97988-e5e9-4f53-beed-f279d0aa393a",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "fix/remove-hyphen-from-preview-subdomain",
+  "summary": "Fix Helm Upgrade Timeout",
+  "created_at": "2026-09-30T14:58:45.383Z",
+  "source": "local"
+ },
+ {
+  "id": "f1e593b5-c65f-4a5a-9e59-9917195ecd25",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot User Assigned Identity Update",
+  "created_at": "2026-09-30T16:43:31.564Z",
+  "source": "local"
+ },
+ {
+  "id": "b745f8f4-ee68-45a7-b33d-c33f51237e97",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "fix/add-event-metadata-to-flux-alerts",
+  "summary": "Investigate Pods Stuck in Init",
+  "created_at": "2026-09-30T16:49:07.248Z",
+  "source": "local"
+ },
+ {
+  "id": "1c179016-7884-4f33-890f-57ec2fdcb310",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Investigate Helm Rollback Failure",
+  "created_at": "2026-09-30T17:00:39.488Z",
+  "source": "local"
+ },
+ {
+  "id": "b38917e0-5411-4d26-b2be-b8f6600f4063",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Verify Helm Release Deletion",
+  "created_at": "2026-09-30T17:08:33.945Z",
+  "source": "local"
+ },
+ {
+  "id": "e93bbadc-bbd5-49cd-a021-ee532cc4803a",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Resolve ConfigMap Reference Issue",
+  "created_at": "2026-09-30T18:30:21.329Z",
+  "source": "local"
+ },
+ {
+  "id": "bd611098-9395-49f4-8147-082c334bac25",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Setup Alert Manager Dashboard",
+  "created_at": "2026-09-30T19:16:26.058Z",
+  "source": "local"
+ },
+ {
+  "id": "3815b7a9-1e5d-476a-9dcf-cdad1318ac6c",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Datadog Cloud SIEM Signals",
+  "created_at": "2026-09-30T20:10:53.850Z",
+  "source": "local"
+ },
+ {
+  "id": "dce2766d-1c4c-4e49-bd55-7066cea065b6",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/flux-capacitor",
+  "branch": "main",
+  "summary": "Fix Image Policy Status Issue",
+  "created_at": "2026-09-30T21:08:25.557Z",
+  "source": "local"
+ },
+ {
+  "id": "24d380d4-45a8-44df-bb48-e03e4eaafc68",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Fix Image Policy Status Issue",
+  "created_at": "2026-09-30T21:09:45.359Z",
+  "source": "local"
+ },
+ {
+  "id": "d95adce5-550e-48f1-aa52-2adfb88428b8",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Investigate Helm Rollback Success",
+  "created_at": "2026-10-01T01:46:20.244Z",
+  "source": "local"
+ },
+ {
+  "id": "c64fbeb4-9797-4a69-a153-f69c2e66aeb8",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Update App Claim Permissions",
+  "created_at": "2026-10-01T02:56:22.326Z",
+  "source": "local"
+ },
+ {
+  "id": "1a14e491-0eb1-4f35-9e83-228d1df8bd96",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Kustomization Error",
+  "created_at": "2026-10-01T19:28:08.451Z",
+  "source": "local"
+ },
+ {
+  "id": "77bdfe87-8d18-4a0a-b1eb-65e7cdb5d45a",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Create Pull Request Command",
+  "created_at": "2026-10-01T20:18:22.239Z",
+  "source": "local"
+ },
+ {
+  "id": "adc0785f-5693-4e42-8fde-68de0c68d304",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Investigate Helm Upgrade Failure",
+  "created_at": "2026-10-01T22:08:08.659Z",
+  "source": "local"
+ },
+ {
+  "id": "3690568e-c799-43de-8ddc-95090893e61e",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Investigate CompositionRef Update Issue",
+  "created_at": "2026-10-02T14:10:40.669Z",
+  "source": "local"
+ },
+ {
+  "id": "b158d69d-624b-4efe-bb00-e28dbdd21de1",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Fix Permalinks App Dry-Run Error",
+  "created_at": "2026-10-02T14:13:04.172Z",
+  "source": "local"
+ },
+ {
+  "id": "c45eff0b-d915-45f4-bedf-cf04c847cec2",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate Helm Release Naming",
+  "created_at": "2026-10-02T14:26:10.989Z",
+  "source": "local"
+ },
+ {
+  "id": "dd92a27f-077f-4892-9f9d-9edb9b7a8c0e",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Investigate Helm Upgrade Failures",
+  "created_at": "2026-10-02T14:30:13.164Z",
+  "source": "local"
+ },
+ {
+  "id": "ab600dfc-31eb-4f26-8d29-1d7f636992b1",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Update ConfigMap Name",
+  "created_at": "2026-10-02T15:51:49.755Z",
+  "source": "local"
+ },
+ {
+  "id": "8d79fa12-d942-447e-b545-f9acb7a615b0",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Storage Accounts Discrepancy",
+  "created_at": "2026-10-02T20:39:57.860Z",
+  "source": "local"
+ },
+ {
+  "id": "9b47b426-4f89-4c8a-83ce-500030f12b97",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Review Kustomization Resource",
+  "created_at": "2026-10-02T21:55:57.151Z",
+  "source": "local"
+ },
+ {
+  "id": "9d0f0cdd-e117-43d1-8870-52051aee38c2",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Investigate XR Version Usage",
+  "created_at": "2026-10-02T22:08:18.058Z",
+  "source": "local"
+ },
+ {
+  "id": "d213ff99-3a3c-41e5-9718-d60ea96b5991",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Resolve Role Assignment Conflict",
+  "created_at": "2026-10-02T22:43:13.721Z",
+  "source": "local"
+ },
+ {
+  "id": "ea429499-ee01-44ee-8feb-dfaf2ef7596d",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Resolve Role Assignment Conflict",
+  "created_at": "2026-10-02T22:43:40.764Z",
+  "source": "local"
+ },
+ {
+  "id": "14e1ef67-28f3-43b4-b4a5-31f37258c59d",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot Helm Install Failures",
+  "created_at": "2026-10-02T22:44:41.060Z",
+  "source": "local"
+ },
+ {
+  "id": "59f330a6-192f-40d8-bcfb-053798620e98",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Resolve Azure Storage Authorization Issues",
+  "created_at": "2026-10-02T23:59:42.622Z",
+  "source": "local"
+ },
+ {
+  "id": "0ff2413f-954e-4a61-b401-64a8cc422e55",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Helm Release Failure",
+  "created_at": "2026-10-03T00:19:29.356Z",
+  "source": "local"
+ },
+ {
+  "id": "c25dcd34-524c-4239-abeb-643858eb31e4",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Suspend All Alerts",
+  "created_at": "2026-10-03T00:26:57.730Z",
+  "source": "local"
+ },
+ {
+  "id": "58907742-27a3-4ee3-a45d-12f57e889c58",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Suspend Alerts in Dev Cluster",
+  "created_at": "2026-10-03T00:50:15.722Z",
+  "source": "local"
+ },
+ {
+  "id": "5ab7c8b3-6001-4710-ab96-6553d85aa797",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "platform-onboard",
+  "summary": "Troubleshoot ConfigMap Resolution Error",
+  "created_at": "2026-10-03T01:41:59.831Z",
+  "source": "local"
+ },
+ {
+  "id": "fbf1e7d2-a3a4-49ad-8e51-4fa291c3b6f2",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Investigate Missing Pecan API Kustomization",
+  "created_at": "2026-10-03T02:20:06.801Z",
+  "source": "local"
+ },
+ {
+  "id": "b1144b2a-6696-4ed5-8b31-504fdf701f17",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Explain Deployment Configuration Usage",
+  "created_at": "2026-10-03T03:28:24.431Z",
+  "source": "local"
+ },
+ {
+  "id": "50e32441-e748-4519-9c43-e8025e4e9b63",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Helm Upgrade Failure",
+  "created_at": "2026-10-05T14:17:32.064Z",
+  "source": "local"
+ },
+ {
+  "id": "51018909-62d9-48f3-9946-4d8b2f7044c4",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Redeploy Pecan API Staging",
+  "created_at": "2026-10-05T14:58:00.378Z",
+  "source": "local"
+ },
+ {
+  "id": "44789364-8769-4027-b325-1eb97c82eabb",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Migrate Key Vault Configuration",
+  "created_at": "2026-10-05T15:21:22.832Z",
+  "source": "local"
+ },
+ {
+  "id": "b8d39532-a842-4072-935e-8e46a1330e5f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Evaluate Environment Configs Usage",
+  "created_at": "2026-10-05T17:01:13.357Z",
+  "source": "local"
+ },
+ {
+  "id": "0fcb2597-72f1-41f0-b904-20ec55d542d0",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Configure Cloudflare Ingress Routing",
+  "created_at": "2026-10-05T17:42:36.451Z",
+  "source": "local"
+ },
+ {
+  "id": "bd21ab83-fe0a-438a-8325-14ca3da4d226",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Delorean Directories",
+  "created_at": "2026-10-05T19:10:50.617Z",
+  "source": "local"
+ },
+ {
+  "id": "5da14c7c-3a3d-4ab6-bfbf-c9312f57e200",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Create Generic App Helm Chart",
+  "created_at": "2026-10-05T19:13:06.056Z",
+  "source": "local"
+ },
+ {
+  "id": "1b44dff7-490e-46e0-b8d2-d94930715fc9",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Investigate Provider Function-Kro",
+  "created_at": "2026-10-05T19:27:18.247Z",
+  "source": "local"
+ },
+ {
+  "id": "4dc37276-5c6c-415c-ad1f-8aa2334ce653",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/helm-charts",
+  "branch": "feat/add-generic-app-chart",
+  "summary": "Understand External Secret Mappings",
+  "created_at": "2026-10-05T22:14:17.409Z",
+  "source": "local"
+ },
+ {
+  "id": "a3a285d1-735b-4b0b-bbca-8cb1d3d19980",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Locate Configuration for rg-shared-staging-centralus",
+  "created_at": "2026-10-06T02:24:00.592Z",
+  "source": "local"
+ },
+ {
+  "id": "b28e63f7-5495-4c4f-849b-c18e005ceae9",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Identify Alpine Linux Registry",
+  "created_at": "2026-10-06T15:32:14.915Z",
+  "source": "local"
+ },
+ {
+  "id": "99043642-b51c-49ad-bc13-253584aba19b",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/helm-charts",
+  "branch": "feat/add-generic-app-chart",
+  "summary": "Understand ImagePullPolicy Usage",
+  "created_at": "2026-10-06T21:04:09.113Z",
+  "source": "local"
+ },
+ {
+  "id": "e5530bab-c2e2-4797-90c2-d58474a5ed97",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Plan Crossplane App Release Pattern",
+  "created_at": "2026-10-07T16:43:46.499Z",
+  "source": "local"
+ },
+ {
+  "id": "c38ad262-affd-4420-8ed6-62f6fbc563af",
+  "agent": "Copilot CLI",
+  "repository": "crossplane-contrib/provider-helm",
+  "branch": null,
+  "summary": "Understand Deployment Strategies",
+  "created_at": "2026-10-07T17:11:06.006Z",
+  "source": "local"
+ },
+ {
+  "id": "a37fc76b-cf7d-4db0-9276-45c01cf5eecb",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Understand Git Push Command",
+  "created_at": "2026-10-08T17:06:51.563Z",
+  "source": "local"
+ },
+ {
+  "id": "20c9e205-66c6-4588-9fb8-3439e04d06b8",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Automate AKS Upgrades with Azure Fleet Manager",
+  "created_at": "2026-10-08T20:45:05.226Z",
+  "source": "local"
+ },
+ {
+  "id": "94fc7e83-7a3e-48e9-8082-aa34a677c2c2",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Investigate Hash Origins",
+  "created_at": "2026-10-09T01:13:03.454Z",
+  "source": "local"
+ },
+ {
+  "id": "6d0a5aab-c4dc-480a-952b-7d1c3958891f",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Expose Composition Hash for Tracking",
+  "created_at": "2026-10-09T01:15:03.530Z",
+  "source": "local"
+ },
+ {
+  "id": "2491370b-628a-4923-9bcc-0d12daba8a07",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Setup Kubeconfig for Multiple AKS",
+  "created_at": "2026-10-09T18:08:01.820Z",
+  "source": "local"
+ },
+ {
+  "id": "bdebcb4a-3f0b-4b7c-a69e-526f228e4a0c",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate Cluster Termination Issue",
+  "created_at": "2026-10-09T18:16:02.070Z",
+  "source": "local"
+ },
+ {
+  "id": "24a68517-515c-4d22-8a7d-5a499d51ae3e",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Terminating Namespaces",
+  "created_at": "2026-10-09T20:39:18.200Z",
+  "source": "local"
+ },
+ {
+  "id": "c52e2b1f-da2f-4f6c-b452-7679d447245f",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Grant DROP Permission to PostgreSQL Role",
+  "created_at": "2026-10-12T16:39:28.281Z",
+  "source": "local"
+ },
+ {
+  "id": "d45d540b-1d5e-42e0-9a82-e37c5a087357",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Add reassign_routines_trigger Variable",
+  "created_at": "2026-10-12T17:48:15.596Z",
+  "source": "local"
+ },
+ {
+  "id": "bea5faf1-d652-4d23-b533-3be4ade47bd1",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "build/bump-app-core-to-latest-pecan-api",
+  "summary": "Install tflint",
+  "created_at": "2026-10-12T18:07:02.203Z",
+  "source": "local"
+ },
+ {
+  "id": "e1178609-16ca-4e6f-9357-4482b10952c3",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "build/bump-app-core-to-latest-pecan-api-prod",
+  "summary": "Check Existing PostgreSQL Grant Role",
+  "created_at": "2026-10-12T19:46:52.498Z",
+  "source": "local"
+ },
+ {
+  "id": "364b417b-5761-4866-a785-caed2c15fe5a",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Delete Managed Resources and Namespace",
+  "created_at": "2026-10-13T22:24:23.748Z",
+  "source": "local"
+ },
+ {
+  "id": "5ecb8652-de3f-4d46-ab19-b2e7e5efc642",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Check Helm Release Status",
+  "created_at": "2026-10-14T20:35:50.032Z",
+  "source": "local"
+ },
+ {
+  "id": "957afa83",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-15T14:41:57.349Z",
+  "source": "cloud"
+ },
+ {
+  "id": "ed4f4244",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-15T15:05:26.154Z",
+  "source": "cloud"
+ },
+ {
+  "id": "54838062",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-15T15:08:12.326Z",
+  "source": "cloud"
+ },
+ {
+  "id": "1500f9f6",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-15T16:03:34.58Z",
+  "source": "cloud"
+ },
+ {
+  "id": "e8bfc69c",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-15T16:10:29.82Z",
+  "source": "cloud"
+ },
+ {
+  "id": "492aabdb",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-15T16:18:33.812Z",
+  "source": "cloud"
+ },
+ {
+  "id": "38a2c6eb",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-15T17:07:41.112Z",
+  "source": "cloud"
+ },
+ {
+  "id": "cda9ae55",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-15T17:09:38.819Z",
+  "source": "cloud"
+ },
+ {
+  "id": "71152e82",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-15T19:41:16.358Z",
+  "source": "cloud"
+ },
+ {
+  "id": "3a2d762d-a146-42de-871a-b73af9331d2d",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Separate Azure Configuration",
+  "created_at": "2026-10-16T14:24:32.196Z",
+  "source": "local"
+ },
+ {
+  "id": "93641026-37d5-4fd4-8e2d-a98c347e252a",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Identify Storage Account Key",
+  "created_at": "2026-10-16T17:16:15.431Z",
+  "source": "local"
+ },
+ {
+  "id": "f5bbf2e5-3fac-412e-ab6a-f4f30b1139ca",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Explain Service Bus Namespace and Queue",
+  "created_at": "2026-10-19T14:27:17.146Z",
+  "source": "local"
+ },
+ {
+  "id": "d2699c57-a717-4f69-b83d-da873753ee97",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Summarize Azure AKS Ticket",
+  "created_at": "2026-10-19T15:41:22.815Z",
+  "source": "local"
+ },
+ {
+  "id": "b6ee17d4-744b-4c72-936a-73cbf086c1c8",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Organize DevOps and Developer Pages",
+  "created_at": "2026-10-19T21:25:18.959Z",
+  "source": "local"
+ },
+ {
+  "id": "fb2cdbcf-d9b5-488f-a400-98bcb7a67fc2",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot ExternalSecret Controller Error",
+  "created_at": "2026-10-20T16:12:54.275Z",
+  "source": "local"
+ },
+ {
+  "id": "a6c7c544-b143-4965-ab4e-75a6b3d9a935",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Fix Git Fetch Username Error",
+  "created_at": "2026-10-21T14:46:17.828Z",
+  "source": "local"
+ },
+ {
+  "id": "2f0bdb48-5e7d-4e32-9aad-86bb13816272",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/base-images",
+  "branch": "main",
+  "summary": "Disable Atlantis Service",
+  "created_at": "2026-10-21T15:40:55.101Z",
+  "source": "local"
+ },
+ {
+  "id": "f732465e-5de3-4776-a7bf-1a58da8dcbf2",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "refactor/modify-federated-credential-in-previews",
+  "summary": "Understand ResourceSet in APIs",
+  "created_at": "2026-10-21T19:38:29.551Z",
+  "source": "local"
+ },
+ {
+  "id": "7ed9ccbe-e027-4eed-a566-60d023bfe891",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Analyze Upstream Downstream Patches",
+  "created_at": "2026-10-21T20:00:45.661Z",
+  "source": "local"
+ },
+ {
+  "id": "c5b4a8f7-11e0-47c9-a539-6c4ed7127043",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "refactor/modify-federated-credential-in-previews",
+  "summary": "Discuss Application Preview Architecture",
+  "created_at": "2026-10-22T19:58:17.999Z",
+  "source": "local"
+ },
+ {
+  "id": "3680cd2f-d534-4b6f-ac15-98c8db9a91fe",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Configure Access for Pecan Features",
+  "created_at": "2026-10-23T13:19:43.251Z",
+  "source": "local"
+ },
+ {
+  "id": "dda23662",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-23T15:02:24.876Z",
+  "source": "cloud"
+ },
+ {
+  "id": "9104a6d4-56f3-455c-b676-1cb3212501f1",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "main",
+  "summary": "Fix Ruby Bugs for CVEs",
+  "created_at": "2026-10-23T15:44:04.328Z",
+  "source": "local"
+ },
+ {
+  "id": "e6aa7cad-bc8b-4fe7-9201-d8387795c871",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Upgrade Node.js for Security Fix",
+  "created_at": "2026-10-23T15:48:58.141Z",
+  "source": "local"
+ },
+ {
+  "id": "e47389ae-d772-4d7c-b6db-d263b66d7a3c",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/flux-capacitor",
+  "branch": "main",
+  "summary": "Troubleshoot Datadog Feature-Extractor",
+  "created_at": "2026-10-23T16:08:23.115Z",
+  "source": "local"
+ },
+ {
+  "id": "8515d679-f626-4d0a-b864-2750a7c5f2e1",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Create Feature-Extractor in stsjcstpecanshared01",
+  "created_at": "2026-10-23T16:40:18.928Z",
+  "source": "local"
+ },
+ {
+  "id": "6e159928-4506-4d41-b136-7a08c257e902",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "main",
+  "summary": "Fix SlidesearchFailureOrchestrator Error",
+  "created_at": "2026-10-23T17:19:01.112Z",
+  "source": "local"
+ },
+ {
+  "id": "4665e3a1",
+  "agent": "Copilot Code Review",
+  "repository": null,
+  "branch": null,
+  "summary": null,
+  "created_at": "2026-10-23T18:12:01.026Z",
+  "source": "cloud"
+ },
+ {
+  "id": "d32b6bd4-4a3b-49cc-beea-3a3f0bfd67d4",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/pecan",
+  "branch": "platform-onboard",
+  "summary": "Create PR for platform-onboard",
+  "created_at": "2026-10-23T18:27:27.804Z",
+  "source": "local"
+ },
+ {
+  "id": "04ef4851-0ad2-46e6-b40a-33424710704e",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/flux-capacitor",
+  "branch": "main",
+  "summary": "Remove Pecan Services Kustomization",
+  "created_at": "2026-10-23T18:45:58.003Z",
+  "source": "local"
+ },
+ {
+  "id": "7df429c7-ffa0-4588-8d53-cf915e689de2",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Remove Pecan Services Kustomization",
+  "created_at": "2026-10-23T18:47:27.528Z",
+  "source": "local"
+ },
+ {
+  "id": "2d26a82a-313d-43f6-929b-730c3125041e",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Evaluate Automated AKS Upgrades",
+  "created_at": "2026-10-26T19:26:47.970Z",
+  "source": "local"
+ },
+ {
+  "id": "c0296ea8-efa2-4556-b1d5-5dc68f8aeb42",
+  "agent": "Copilot CLI",
+  "repository": "stjude/helm-charts",
+  "branch": "master",
+  "summary": "Run Helm Upgrade for Datadog",
+  "created_at": "2026-10-26T21:02:29.065Z",
+  "source": "local"
+ },
+ {
+  "id": "be42f053-718b-4e05-8bfa-63bf708e99fa",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "feat/allow-datadog-login-identity-from-new-platform-clusters",
+  "summary": "Review and Fix Code Changes",
+  "created_at": "2026-10-26T21:42:35.777Z",
+  "source": "local"
+ },
+ {
+  "id": "17c3e362-4192-490f-baac-4984ded449d4",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Explain Host Header with Example",
+  "created_at": "2026-10-27T15:12:25.975Z",
+  "source": "local"
+ },
+ {
+  "id": "086c831e-7b5f-48a9-b435-ad0e47ed0c0f",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Find Azure AD Service Principal Owner",
+  "created_at": "2026-10-27T16:34:27.377Z",
+  "source": "local"
+ },
+ {
+  "id": "968c4fd9-9ae7-43cd-a559-b04b392826ac",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Discuss gh-copilot-memory-dashboard Framework",
+  "created_at": "2026-10-27T16:52:54.568Z",
+  "source": "local"
+ },
+ {
+  "id": "38acf2c5-f6da-44cd-8fc8-7b8cb5f9850f",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "main",
+  "summary": "Identify Production Database",
+  "created_at": "2026-10-27T20:48:58.108Z",
+  "source": "local"
+ },
+ {
+  "id": "40f18a71-1694-42c9-b2cc-b102f097753e",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Create pg_stat_statements in Pecan_Dev",
+  "created_at": "2026-10-27T21:45:34.566Z",
+  "source": "local"
+ },
+ {
+  "id": "0a52385f-f2dc-4035-b0d8-d85af86e109f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Understand cnpg for Previews",
+  "created_at": "2026-10-28T14:06:19.234Z",
+  "source": "local"
+ },
+ {
+  "id": "e94adc8b-ea07-4315-8aeb-bffaba71141d",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Create Custom Agent",
+  "created_at": "2026-11-05T21:33:09.386Z",
+  "source": "local"
+ },
+ {
+  "id": "56cdf13d-4ea6-4521-986d-2adb8f3b2132",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Crossplane Configuration APIs",
+  "created_at": "2026-11-05T22:04:13.058Z",
+  "source": "local"
+ },
+ {
+  "id": "367f0dd6-d2d0-4d09-a17b-93076dd749b8",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Delete Context from gh-copilot-memory-dashboard",
+  "created_at": "2026-11-06T15:21:40.856Z",
+  "source": "local"
+ },
+ {
+  "id": "3946e210-4486-4f0a-9401-f6287db9e6cb",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "main",
+  "summary": "Remove Flux Helm Notification",
+  "created_at": "2026-11-06T16:29:11.794Z",
+  "source": "local"
+ },
+ {
+  "id": "0adf5d6c-bccd-4bde-a970-8a836d48b5af",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/flux-capacitor",
+  "branch": "chore/remove-slack-notification-about-helm-releases",
+  "summary": "Cancel .ven Environment",
+  "created_at": "2026-11-06T22:24:22.774Z",
+  "source": "local"
+ },
+ {
+  "id": "e79178f2-cfad-4b49-89ad-681093f76397",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Cloudflare Implementation Overview",
+  "created_at": "2026-11-09T21:30:52.858Z",
+  "source": "local"
+ },
+ {
+  "id": "72e67177-2c35-4d36-b1f3-980861f0178c",
+  "agent": "Copilot CLI",
+  "repository": "crh225/gh-copilot-memory-dashboard",
+  "branch": "main",
+  "summary": "Investigate Rollbar Error Reports",
+  "created_at": "2026-11-09T22:04:31.416Z",
+  "source": "local"
+ },
+ {
+  "id": "07d68b4f-a8ca-4659-bdeb-bed7e1f3e21f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Create AI Agent in Sandbox",
+  "created_at": "2026-11-10T21:27:13.883Z",
+  "source": "local"
+ },
+ {
+  "id": "ecb5a708-9342-45b2-844a-12f11699e7ad",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Understanding Controller in Tech",
+  "created_at": "2026-11-10T21:37:17.854Z",
+  "source": "local"
+ },
+ {
+  "id": "939d63b3-5727-4052-809a-fdf7eab8e66d",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "[Paste #1 - 25 lines]",
+  "created_at": "2026-11-11T20:30:50.061Z",
+  "source": "local"
+ },
+ {
+  "id": "cb300089-9b85-4bb4-8c1d-2547e52c1651",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/delorean",
+  "branch": "main",
+  "summary": "Upgrade Control Plane and Kubelet to 1.36",
+  "created_at": "2026-11-11T21:55:07.342Z",
+  "source": "local"
+ },
+ {
+  "id": "448b524e-69f0-4834-9a02-03e7cdfc3a9c",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Permalinks NS Termination",
+  "created_at": "2026-11-16T21:12:55.209Z",
+  "source": "local"
+ },
+ {
+  "id": "62eaa023-27b2-4e22-8fc3-5c17b6c9aaff",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "ci/remove-legacy-preview-deploy-workflow",
+  "summary": "Fix GitHub Action Issue",
+  "created_at": "2026-11-16T21:33:15.404Z",
+  "source": "local"
+ },
+ {
+  "id": "895a2922-7754-46e9-b63c-8c2fc2cb6c53",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/cicd-workflows",
+  "branch": "feat/app-ci-workflow",
+  "summary": "give me a better description. - don't mention app-pr yaml or the legacy helm preview inputs",
+  "created_at": "2026-11-17T16:25:51.056Z",
+  "source": "local"
+ },
+ {
+  "id": "4a06e2ae-6b9a-4435-861b-9ea359b933e0",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "main",
+  "summary": "is this running after every commit made?",
+  "created_at": "2026-11-17T16:28:13.311Z",
+  "source": "local"
+ },
+ {
+  "id": "a2328afb-1467-4207-a5fc-e20864f90656",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/permalinks",
+  "branch": "ci/consolidate-docker-build-workflows",
+  "summary": "Fix FluxKustomization Termination Issue",
+  "created_at": "2026-11-18T17:03:15.073Z",
+  "source": "local"
+ },
+ {
+  "id": "3d663904-b112-435d-9a2e-c39e7c5da141",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Check GitHub Repository Access",
+  "created_at": "2026-11-18T19:23:09.167Z",
+  "source": "local"
+ },
+ {
+  "id": "5215cf6e-8d7c-4308-ba60-bc6634508636",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Shut Down VMs in Cluster",
+  "created_at": "2026-11-19T16:16:40.191Z",
+  "source": "local"
+ },
+ {
+  "id": "6372c937-0386-4c04-95c3-82ec78e93104",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Estimate App Cluster Costs",
+  "created_at": "2026-11-19T17:19:17.772Z",
+  "source": "local"
+ },
+ {
+  "id": "c2c96f9b-c83e-4865-9a94-d49dde42da5b",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Upgrade KubernetesCluster to 1.36",
+  "created_at": "2026-11-19T19:49:35.469Z",
+  "source": "local"
+ },
+ {
+  "id": "faa07a20-d478-4af5-8133-61fe3631f11f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Stale Resource Issue",
+  "created_at": "2026-12-07T17:04:06.900Z",
+  "source": "local"
+ },
+ {
+  "id": "0e837dc5-ee61-4b89-b5c7-de6e298a71ea",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Kubernetes Connection Issue",
+  "created_at": "2026-12-07T17:49:51.009Z",
+  "source": "local"
+ },
+ {
+  "id": "3c99ef11-c5a3-4c94-81dc-48f3d175e2af",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "main",
+  "summary": "Review Crossplane ProviderConfigs",
+  "created_at": "2026-12-07T19:19:56.288Z",
+  "source": "local"
+ },
+ {
+  "id": "23a2ce34-e4a3-49a5-b56c-d28c3d9544a8",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Search Nodes with Label karpenter.sh/nodepool: infra",
+  "created_at": "2026-12-08T22:11:36.436Z",
+  "source": "local"
+ },
+ {
+  "id": "90fe4358-d835-452d-897c-bafbdbdbf81c",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/database-parameters",
+  "summary": "Improve Vault API Behavior",
+  "created_at": "2026-12-09T15:21:32.438Z",
+  "source": "local"
+ },
+ {
+  "id": "2da03853-4263-49eb-8fe9-44bcdeb39883",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/database-parameters",
+  "summary": "Improve Vault API Management",
+  "created_at": "2026-12-09T15:31:12.260Z",
+  "source": "local"
+ },
+ {
+  "id": "29be96b6-d35c-4cbe-a6cd-5aaa334aa48f",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Delorean and Crossplane Setup",
+  "created_at": "2026-12-09T15:44:42.952Z",
+  "source": "local"
+ },
+ {
+  "id": "c7fc437a-2eca-4e50-bf89-c5938429a4a8",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review GitHub Pull Request Changes",
+  "created_at": "2026-12-09T17:08:58.568Z",
+  "source": "local"
+ },
+ {
+  "id": "c2ab3545-e97c-49c8-98dd-3a6e5f800aa3",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "main",
+  "summary": "Mimic GitHub Commits in Viz",
+  "created_at": "2026-12-09T20:13:28.640Z",
+  "source": "local"
+ },
+ {
+  "id": "ed6f5047-21b9-471b-ada2-9cad5f55afdd",
+  "agent": "Copilot CLI",
+  "repository": "stjudedev/crossplane-configuration-azure",
+  "branch": "feat/database-always-dedicated-node-pool",
+  "summary": "Check Dapr Logs for Pecan",
+  "created_at": "2026-12-10T00:45:05.773Z",
+  "source": "local"
+ },
+ {
+  "id": "007b702e-fc78-4fba-b2b4-8afeaf5ef0ba",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot ResourceGroup Deletion",
+  "created_at": "2026-12-10T02:01:31.861Z",
+  "source": "local"
+ },
+ {
+  "id": "94618387-da6a-44c9-a582-f3766ec070e5",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review delorean and stjudecloud/delorean",
+  "created_at": "2026-12-10T14:37:25.322Z",
+  "source": "local"
+ },
+ {
+  "id": "8913ade2-b005-4b7c-ab12-f61415ebed0d",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "rotate-storage-key",
+  "summary": "Discuss Recent Session Context",
+  "created_at": "2026-12-10T16:50:51.955Z",
+  "source": "local"
+ },
+ {
+  "id": "6bc2ea85-485b-4745-8385-2d90fcae7bd6",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "rotate-storage-key",
+  "summary": "Image Analysis Session",
+  "created_at": "2026-12-10T18:16:57.602Z",
+  "source": "local"
+ },
+ {
+  "id": "af68729b-3802-4563-8626-747b22b4684c",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "rotate-storage-key",
+  "summary": "Decrypt Using sops Command",
+  "created_at": "2026-12-10T18:23:27.617Z",
+  "source": "local"
+ },
+ {
+  "id": "b204ff9a-f24e-47b2-b513-c8add003de41",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Image Analysis Session",
+  "created_at": "2026-12-10T19:08:46.925Z",
+  "source": "local"
+ },
+ {
+  "id": "ffb6daf2-095d-45e2-bf44-0beca9358e05",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Run Git Command for Secrets",
+  "created_at": "2026-12-10T21:41:38.528Z",
+  "source": "local"
+ },
+ {
+  "id": "344d0c2d-9dc8-4269-be72-8d9ca3b28db0",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "main",
+  "summary": "Share Sensitive Secrets Securely",
+  "created_at": "2026-12-10T22:16:39.803Z",
+  "source": "local"
+ },
+ {
+  "id": "906d913a-d9bb-4c50-8feb-de7ec06373f3",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "rotate-staging-storage-key",
+  "summary": "Resolve Git Push Issues",
+  "created_at": "2026-12-11T20:05:04.472Z",
+  "source": "local"
+ },
+ {
+  "id": "1ea0d04d-b9ff-44ac-a35f-ef258c98a1a8",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Steps to Decode GitHub Commit",
+  "created_at": "2026-12-11T20:54:25.695Z",
+  "source": "local"
+ },
+ {
+  "id": "62e09476-d59e-4a99-9fcc-5e24954c1b12",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Investigate CrashLoopBackOff Pods",
+  "created_at": "2026-12-11T21:36:28.238Z",
+  "source": "local"
+ },
+ {
+  "id": "e562cc40-97e9-41a5-aa4b-c5028c3a4675",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Write Resume Assistance",
+  "created_at": "2026-12-13T02:20:30.653Z",
+  "source": "local"
+ },
+ {
+  "id": "2ae66535-e3a1-4dc9-a39c-3f566aadf37a",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Check External Secrets Permissions",
+  "created_at": "2026-12-14T16:23:59.817Z",
+  "source": "local"
+ },
+ {
+  "id": "718e93d7-1bb9-44a6-9d13-d27b3eeea846",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Decrypt Database_URL Password",
+  "created_at": "2026-12-14T16:28:47.417Z",
+  "source": "local"
+ },
+ {
+  "id": "9d0359ef-faed-4050-8773-26c1063df3de",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/viz",
+  "branch": "ci/consolidate-docker-build-and-inline-pr-checks",
+  "summary": "Explain .env.ci Usage",
+  "created_at": "2026-12-14T17:50:28.991Z",
+  "source": "local"
+ },
+ {
+  "id": "55117880-f816-4f06-bc30-a9e8c0921cf1",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "main",
+  "summary": "Create Blob Containers for Migration",
+  "created_at": "2026-12-14T19:54:30.884Z",
+  "source": "local"
+ },
+ {
+  "id": "9cba37c6-431b-4d6b-8984-44af7ae56a1e",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "main",
+  "summary": "Check 689 Status",
+  "created_at": "2026-12-14T20:04:01.792Z",
+  "source": "local"
+ },
+ {
+  "id": "a2826132-82ab-4c04-9afc-d280e491999b",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Resolve Database Connection Errors",
+  "created_at": "2026-12-14T20:08:16.731Z",
+  "source": "local"
+ },
+ {
+  "id": "e1034031-6112-4758-971c-11f8ac6629f1",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "exitr",
+  "created_at": "2026-12-14T20:25:10.546Z",
+  "source": "local"
+ },
+ {
+  "id": "029c3f53-0650-471a-af1a-7152502255b0",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Troubleshoot Run Migrations Error",
+  "created_at": "2026-12-14T20:26:13.604Z",
+  "source": "local"
+ },
+ {
+  "id": "34580e50-5714-4b8a-8ac1-0a1b16f19c10",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Fix Kustomization Termination Issue",
+  "created_at": "2026-12-14T21:35:09.743Z",
+  "source": "local"
+ },
+ {
+  "id": "307655f6-8802-4ee1-9dbd-536720d778c6",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/genomics-platform",
+  "branch": "platform-onboard",
+  "summary": "Investigate Genomics-Platform OOMKilled Pods",
+  "created_at": "2026-12-14T21:43:02.744Z",
+  "source": "local"
+ },
+ {
+  "id": "8e42930c-6485-43a0-a31d-42d0a464fb93",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Understanding Pod Labels for Job Scheduling",
+  "created_at": "2026-12-14T21:49:59.293Z",
+  "source": "local"
+ },
+ {
+  "id": "0d09b0f5-f2bc-4372-a1e6-46fa164a4e5c",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Debug Puma and Datadog Connection",
+  "created_at": "2026-12-14T21:53:14.692Z",
+  "source": "local"
+ },
+ {
+  "id": "fd08daf7-2a44-4697-a39c-68ab7362c321",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Review Recent Previews Session",
+  "created_at": "2026-12-14T21:58:23.904Z",
+  "source": "local"
+ },
+ {
+  "id": "ad22cc6e-8f2b-4791-88a8-03e21c9977c1",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Release to Prod with Port AI",
+  "created_at": "2026-12-14T22:26:55.256Z",
+  "source": "local"
+ },
+ {
+  "id": "045d2138-c6d3-4902-a52c-c5feb61ca1bd",
+  "agent": "Copilot CLI",
+  "repository": "stjudecloud/delorean",
+  "branch": "feat/migrate-from-fileshare-to-blob-storage",
+  "summary": "Review GitHub Actions Run",
+  "created_at": "2026-12-15T15:14:11.145Z",
+  "source": "local"
+ },
+ {
+  "id": "207ea790-f0b2-44f9-bc3a-926bc7fc3ba6",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Check GitHub Repo Visibility",
+  "created_at": "2026-12-15T17:23:41.732Z",
+  "source": "local"
+ },
+ {
+  "id": "3b799c6a-68c0-47ec-8b34-5787922e915a",
+  "agent": "Copilot CLI",
+  "repository": null,
+  "branch": null,
+  "summary": "Visualize Copilot Agents",
+  "created_at": "2026-12-15T17:42:32.148Z",
+  "source": "local"
+ }
+]
