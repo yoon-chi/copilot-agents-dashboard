@@ -9,8 +9,10 @@ from collections import Counter
 from http.server import HTTPServer, SimpleHTTPRequestHandler
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STATE_DIR = os.path.expanduser("~/.copilot/session-state")
-STORE_DB = os.path.expanduser("~/.copilot/session-store.db")
+COPILOT_HOME = os.path.expanduser(os.environ.get("COPILOT_HOME", "~/.copilot"))
+STATE_DIR = os.path.join(COPILOT_HOME, "session-state")
+STORE_DB = os.path.join(COPILOT_HOME, "session-store.db")
+SNAPSHOT = os.environ.get("PEN_SNAPSHOT", os.path.join(HERE, "sessions.json"))
 UUID_RE = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
 WORKING_WINDOW = 20      # seconds since last event to count as "working"
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8765
@@ -114,7 +116,7 @@ def delete_session(sid):
         return 200, f"deleted folder; index cleanup failed: {e}"
     # keep the creature snapshot consistent
     try:
-        p = os.path.join(HERE, "sessions.json")
+        p = SNAPSHOT
         rows = [r for r in json.load(open(p)) if r["id"] != sid]
         json.dump(rows, open(p, "w"), indent=1)
     except (OSError, ValueError):
@@ -164,7 +166,7 @@ def local_live():
 
 
 def load_snapshot():
-    with open(os.path.join(HERE, "sessions.json")) as f:
+    with open(SNAPSHOT) as f:
         return json.load(f)
 
 

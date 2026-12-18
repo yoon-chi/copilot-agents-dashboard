@@ -17,7 +17,7 @@
   #side li .t{color:#8b949e} #side li .w{color:#d29922}
   .lvl{display:inline-block;background:#30363d;border-radius:10px;padding:1px 8px;font-size:11px;margin-left:6px}
   #side .x{float:right;cursor:pointer;color:#8b949e}
-  #tabs{position:absolute;top:10px;right:14px;display:flex;gap:4px;background:#161b22;border:1px solid #30363d;border-radius:6px;padding:3px}
+  #tabs{position:absolute;z-index:2;top:10px;right:14px;display:flex;gap:4px;background:#161b22;border:1px solid #30363d;border-radius:6px;padding:3px}
   #tabs button{background:none;border:0;color:#8b949e;font:12px ui-monospace;padding:4px 10px;border-radius:4px;cursor:pointer}
   #tabs button.on{background:#30363d;color:#e6edf3}
   #sess{position:absolute;inset:0;display:none;flex-direction:column;background:#0d1117;padding:48px 20px 16px}
@@ -240,13 +240,15 @@ const fmtSize = b => b > 1e6 ? (b/1e6).toFixed(1)+' MB' : (b/1e3).toFixed(0)+' K
 const fmtDate = s => s ? s.slice(0,16).replace('T',' ') : '—';
 const home = /^\/Users\/[^/]+/;
 
-document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
-  view = b.dataset.v;
-  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
-  $('sess').classList.toggle('open', view === 'sess');
-  $('hud').style.display = view === 'sess' ? 'none' : '';
-  if (view === 'sess') loadSessions();
-});
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => showView(b.dataset.v));
+function showView(v){
+  view = v; location.hash = v === 'sess' ? 'sessions' : '';
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x.dataset.v === v));
+  $('sess').classList.toggle('open', v === 'sess');
+  $('hud').style.display = v === 'sess' ? 'none' : '';
+  if (v === 'sess') loadSessions();
+}
+if (location.hash === '#sessions') showView('sess');
 
 async function loadSessions(){
   $('scount').textContent = 'loading…';
