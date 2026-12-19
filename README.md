@@ -68,6 +68,9 @@ repository/branch, directory, turn count, size on disk, and timestamps.
 - Search across name, repo, cwd, branch and id
 - Filters: all · named only · unnamed only · no turns · open now
 - Click column headers to sort; select-all applies to the filtered rows
+- **Click a row** to open the session: full transcript (your prompts, Copilot's replies, which
+  tools it called), models used, files touched, and a `copilot --resume` hint. From there,
+  **delete this session** or **← back** (or `Esc`) to return to the list
 - Delete one row (✕) or many (checkboxes → **delete selected**); a confirmation lists what will go
 
 Deleting a session:
@@ -97,6 +100,7 @@ All endpoints are served on `127.0.0.1` only.
 | --- | --- | --- |
 | `GET` | `/state` | Agents with status, counts, open sessions, recent sessions |
 | `GET` | `/sessions` | All local sessions with metadata and `open_pid` |
+| `GET` | `/sessions/<uuid>` | One session: metadata, models, tool counts, files, transcript |
 | `DELETE` | `/sessions/<uuid>` | Delete one session |
 | `POST` | `/sessions/delete` | Body `{"ids": [...]}`; returns per-id results |
 

@@ -29,7 +29,7 @@ def pid_alive(pid):
 
 
 def session_name(d):
-    return read_workspace(d).get("name")
+    return display_name(d, read_workspace(d))
 
 
 def read_workspace(d):
@@ -77,6 +77,29 @@ def turn_counts():
         return {}
 
 
+def first_prompt(d, limit=120):
+    """First user message, used as a title for sessions the CLI never named."""
+    try:
+        with open(os.path.join(d, "events.jsonl"), encoding="utf-8", errors="ignore") as f:
+            for line in f:
+                if '"user.message"' not in line:
+                    continue
+                try:
+                    ev = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                if ev.get("type") == "user.message":
+                    text = " ".join((ev.get("data") or {}).get("content", "").split())
+                    return text[:limit] + ("…" if len(text) > limit else "") if text else None
+    except OSError:
+        pass
+    return None
+
+
+def display_name(d, m):
+    return m.get("name") or first_prompt(d)
+
+
 def list_sessions():
     turns = turn_counts()
     out = []
@@ -86,12 +109,54 @@ def list_sessions():
             continue
         m = read_workspace(d)
         out.append(dict(
-            id=sid, name=m.get("name"), cwd=m.get("cwd"), repository=m.get("repository"),
+            id=sid, name=display_name(d, m), cwd=m.get("cwd"), repository=m.get("repository"),
             branch=m.get("branch"), created_at=m.get("created_at"), updated_at=m.get("updated_at"),
             user_named=m.get("user_named") == "true", turns=turns.get(sid, 0),
             size=dir_size(d), open_pid=live_pid(d)))
     out.sort(key=lambda s: s["updated_at"] or "", reverse=True)
     return out
+
+
+def session_detail(sid):
+    if not UUID_RE.match(sid):
+        return None
+    d = os.path.join(STATE_DIR, sid)
+    if not os.path.isdir(d):
+        return None
+    m = read_workspace(d)
+    transcript, models, tool_counts = [], Counter(), Counter()
+    try:
+        with open(os.path.join(d, "events.jsonl"), encoding="utf-8", errors="ignore") as f:
+            for line in f:
+                try:
+                    ev = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                t, data, ts = ev.get("type"), ev.get("data") or {}, ev.get("timestamp")
+                if t == "user.message":
+                    transcript.append(dict(role="user", text=data.get("content") or "", ts=ts))
+                elif t == "assistant.message":
+                    tools = [r.get("name") for r in data.get("toolRequests") or [] if r.get("name")]
+                    tool_counts.update(tools)
+                    if data.get("model"):
+                        models[data["model"]] += 1
+                    if data.get("content") or tools:
+                        transcript.append(dict(role="assistant", text=data.get("content") or "", tools=tools, ts=ts))
+    except OSError:
+        pass
+    files = []
+    try:
+        con = sqlite3.connect(f"file:{STORE_DB}?mode=ro", uri=True, timeout=2)
+        files = [r[0] for r in con.execute(
+            "SELECT DISTINCT file_path FROM session_files WHERE session_id = ? ORDER BY file_path", (sid,))]
+        con.close()
+    except sqlite3.Error:
+        pass
+    return dict(
+        id=sid, name=display_name(d, m), cwd=m.get("cwd"), repository=m.get("repository"), branch=m.get("branch"),
+        created_at=m.get("created_at"), updated_at=m.get("updated_at"), size=dir_size(d), open_pid=live_pid(d),
+        models=[k for k, _ in models.most_common()], tools=tool_counts.most_common(12),
+        files=files, transcript=transcript)
 
 
 def delete_session(sid):
@@ -209,6 +274,9 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path.startswith("/state"):
             self.send_json(state())
+        elif self.path.startswith("/sessions/"):
+            det = session_detail(self.path.split("/")[2].split("?")[0])
+            self.send_json(det if det else dict(error="not found"), 200 if det else 404)
         elif self.path.startswith("/sessions"):
             self.send_json(dict(sessions=list_sessions()))
         else:

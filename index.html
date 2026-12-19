@@ -33,6 +33,19 @@
   #stbl td.nm{white-space:normal;max-width:360px} .dim{color:#6e7681} .badge{font-size:10px;border-radius:10px;padding:1px 7px;background:#1f6f2f;color:#a6f5b0;margin-left:6px}
   .rm{color:#8b949e;cursor:pointer;background:none;border:0;font:12px ui-monospace} .rm:hover{color:#ff7b72} .rm:disabled{opacity:.3;cursor:default}
   #sfoot{color:#8b949e;font-size:12px;margin-top:8px;display:flex;justify-content:space-between}
+  #stbl tr{cursor:pointer}
+  #detail{position:absolute;inset:0;display:none;flex-direction:column;background:#0d1117;padding:48px 20px 16px;z-index:1}
+  #detail.open{display:flex}
+  #dhead{display:flex;align-items:flex-start;gap:14px;margin-bottom:12px}
+  #dhead h2{margin:0;font-size:18px;flex:1} #dhead .meta{color:#8b949e;font-size:12px;margin-top:4px;line-height:1.7}
+  #dhead code{background:#161b22;border:1px solid #30363d;border-radius:4px;padding:1px 6px;font-size:11px}
+  .chips{margin-top:6px} .chip{display:inline-block;background:#161b22;border:1px solid #30363d;border-radius:10px;padding:1px 8px;font-size:11px;margin:2px 4px 2px 0;color:#8b949e}
+  #dbody{flex:1;overflow:auto;border:1px solid #30363d;border-radius:6px;padding:14px;background:#0b0f14}
+  .msg{max-width:78%;margin:8px 0;padding:8px 12px;border-radius:8px;white-space:pre-wrap;word-break:break-word;font-size:12.5px;line-height:1.5}
+  .msg.user{background:#1f3b63;margin-left:auto} .msg.assistant{background:#161b22;border:1px solid #30363d}
+  .msg .ts{display:block;color:#6e7681;font-size:10px;margin-top:4px} .msg .tools{margin-top:6px}
+  .msg .tools span{display:inline-block;background:#21262d;border-radius:4px;padding:0 6px;font-size:10px;color:#d29922;margin:1px 3px 1px 0}
+  details.files{margin-top:8px;font-size:12px;color:#8b949e} details.files ul{margin:4px 0 0;padding-left:18px;columns:2}
 </style>
 <div id="pen">
   <canvas id="c"></canvas>
@@ -50,7 +63,15 @@
       <th data-k="name">Name</th><th data-k="repository">Repository</th><th data-k="cwd">Directory</th>
       <th data-k="turns">Turns</th><th data-k="size">Size</th><th data-k="updated_at">Updated</th><th data-k="created_at">Created</th><th></th>
     </tr></thead><tbody id="sbody"></tbody></table></div>
-    <div id="sfoot"><span id="scount"></span><span class="dim">delete removes the local folder + index rows · sessions open in a running CLI cannot be deleted</span></div>
+    <div id="sfoot"><span id="scount"></span><span class="dim">click a row to open it · delete removes the local folder + index rows · sessions open in a running CLI cannot be deleted</span></div>
+  </div>
+  <div id="detail">
+    <div id="dhead">
+      <button class="btn" id="dback">← back</button>
+      <div style="flex:1"><h2 id="dname"></h2><div class="meta" id="dmeta"></div><div class="chips" id="dchips"></div><details class="files" id="dfiles"></details></div>
+      <button class="btn danger" id="ddel">delete this session</button>
+    </div>
+    <div id="dbody"></div>
   </div>
 </div>
 <aside id="side"></aside>
@@ -275,7 +296,7 @@ function renderSessions(){
   const rows = filtered();
   $('sbody').innerHTML = rows.map(s => `<tr data-id="${s.id}">
     <td><input type="checkbox" class="ck" ${sel.has(s.id)?'checked':''} ${s.open_pid?'disabled':''}></td>
-    <td class="nm">${s.name ? esc(s.name) : '<span class="dim">(untitled)</span>'}${s.open_pid ? '<span class="badge">open</span>' : ''}<br><span class="dim">${s.id.slice(0,8)}${s.branch ? ' · '+esc(s.branch) : ''}</span></td>
+    <td class="nm">${s.name ? esc(s.name) : '<span class="dim">(empty session — no prompts)</span>'}${s.open_pid ? '<span class="badge">open</span>' : ''}<br><span class="dim">${s.id.slice(0,8)}${s.branch ? ' · '+esc(s.branch) : ''}</span></td>
     <td>${esc(s.repository || '—')}</td>
     <td title="${esc(s.cwd||'')}">${esc((s.cwd||'—').replace(home,'~'))}</td>
     <td>${s.turns}</td><td>${fmtSize(s.size)}</td>
@@ -301,18 +322,46 @@ $('sbody').onclick = e => {
   const id = tr.dataset.id;
   if (e.target.classList.contains('ck')) { e.target.checked ? sel.add(id) : sel.delete(id); renderSessions(); }
   else if (e.target.classList.contains('rm')) removeSessions([id]);
+  else if (e.target.tagName !== 'INPUT') openDetail(id);
 };
 $('delsel').onclick = () => removeSessions([...sel]);
+
+// ---------- session detail ----------
+let detailId = null;
+async function openDetail(id){
+  detailId = id;
+  $('detail').classList.add('open');
+  $('dname').textContent = 'loading…'; $('dmeta').textContent = ''; $('dchips').innerHTML = ''; $('dfiles').innerHTML = ''; $('dbody').innerHTML = '';
+  const r = await fetch('/sessions/' + id, {cache:'no-store'});
+  if (!r.ok) { $('dname').textContent = 'session not found'; return; }
+  const s = await r.json();
+  $('dname').innerHTML = (s.name ? esc(s.name) : '<span class="dim">(empty session — no prompts)</span>') + (s.open_pid ? '<span class="badge">open</span>' : '');
+  $('dmeta').innerHTML = `<code>${s.id}</code> · ${s.transcript.filter(m => m.role==='user').length} prompts · ${fmtSize(s.size)}<br>`
+    + `${esc(s.repository || 'no repository')}${s.branch ? ' @ ' + esc(s.branch) : ''} · ${esc((s.cwd||'').replace(home,'~'))}<br>`
+    + `created ${fmtDate(s.created_at)} · updated ${fmtDate(s.updated_at)} · resume with <code>copilot --resume ${s.id.slice(0,8)}</code>`;
+  $('dchips').innerHTML = s.models.map(m => `<span class="chip">${esc(m)}</span>`).join('')
+    + s.tools.map(([t, n]) => `<span class="chip">${esc(t)} ×${n}</span>`).join('');
+  $('dfiles').innerHTML = s.files.length ? `<summary>${s.files.length} files touched</summary><ul>${s.files.map(f => `<li>${esc(f.replace(home,'~'))}</li>`).join('')}</ul>` : '';
+  $('ddel').disabled = !!s.open_pid; $('ddel').title = s.open_pid ? 'open in pid ' + s.open_pid : '';
+  $('dbody').innerHTML = s.transcript.length ? s.transcript.map(m => `<div class="msg ${m.role}">${esc(m.text)}${
+      m.tools?.length ? `<div class="tools">${m.tools.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''
+    }<span class="ts">${m.ts ? fmtDate(m.ts) : ''}</span></div>`).join('') : '<div class="dim">no messages recorded</div>';
+}
+function closeDetail(){ detailId = null; $('detail').classList.remove('open'); }
+$('dback').onclick = closeDetail;
+$('ddel').onclick = async () => { if (detailId) { const ok = await removeSessions([detailId]); if (ok) closeDetail(); } };
+addEventListener('keydown', e => { if (e.key === 'Escape' && detailId) closeDetail(); });
 
 async function removeSessions(ids){
   const names = ids.map(id => sessions.find(s => s.id === id)?.name || id.slice(0,8));
   const preview = names.slice(0,5).join('\n') + (names.length > 5 ? `\n…and ${names.length-5} more` : '');
-  if (!confirm(`Permanently delete ${ids.length} session${ids.length>1?'s':''}?\n\n${preview}\n\nThis removes the local history folder and index entries. It cannot be undone.`)) return;
+  if (!confirm(`Permanently delete ${ids.length} session${ids.length>1?'s':''}?\n\n${preview}\n\nThis removes the local history folder and index entries. It cannot be undone.`)) return false;
   const r = await fetch('/sessions/delete', { method: 'POST', headers: {'Content-Type':'application/json','X-Pen':'1'}, body: JSON.stringify({ ids }) });
   const { results } = await r.json();
   const failed = results.filter(x => x.code !== 200);
   ids.forEach(id => sel.delete(id));
   if (failed.length) alert('Some sessions were not deleted:\n' + failed.map(f => `${f.id.slice(0,8)}: ${f.message}`).join('\n'));
   loadSessions();
+  return failed.length === 0;
 }
 </script>

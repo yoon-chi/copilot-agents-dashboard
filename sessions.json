@@ -36,24 +36,6 @@
   "source": "cloud"
  },
  {
-  "id": "f38d69ec-089b-4dbf-a252-93cccecfba24",
-  "agent": "Copilot CLI",
-  "repository": null,
-  "branch": null,
-  "summary": null,
-  "created_at": "2026-07-09T20:17:47.428Z",
-  "source": "local"
- },
- {
-  "id": "0f312d72-0357-410f-ad69-15ffc44f6d73",
-  "agent": "Copilot CLI",
-  "repository": "stjudedev/delorean",
-  "branch": "main",
-  "summary": null,
-  "created_at": "2026-07-09T20:27:55.263Z",
-  "source": "local"
- },
- {
   "id": "6ffa377a-4697-4460-990d-bd64f1dce772",
   "agent": "Copilot CLI",
   "repository": "stjudedev/delorean",
@@ -72,39 +54,12 @@
   "source": "local"
  },
  {
-  "id": "8b53bd0b-ea63-4900-be19-f75cd61bb79c",
-  "agent": "Copilot CLI",
-  "repository": "stjudedev/crossplane-configuration-azure",
-  "branch": "main",
-  "summary": null,
-  "created_at": "2026-07-10T16:00:29.843Z",
-  "source": "local"
- },
- {
-  "id": "0116d148-1a31-4aa0-b6b9-f26512ab2744",
-  "agent": "Copilot CLI",
-  "repository": null,
-  "branch": null,
-  "summary": "Troubleshoot Permalinks Upstream Issue",
-  "created_at": "2026-07-10T16:00:42.716Z",
-  "source": "local"
- },
- {
   "id": "8d9e2c01-b81c-44e6-a21c-46e6ac6dda6c",
   "agent": "Copilot CLI",
   "repository": "stjudedev/crossplane-configuration-azure",
   "branch": "main",
   "summary": "Explore Git Blame Extension",
   "created_at": "2026-07-10T16:11:34.730Z",
-  "source": "local"
- },
- {
-  "id": "5655c92c-8026-45f4-bc76-54ceadba0f5e",
-  "agent": "Copilot CLI",
-  "repository": null,
-  "branch": null,
-  "summary": "Remove Finalizer From Cluster",
-  "created_at": "2026-07-10T16:22:51.497Z",
   "source": "local"
  },
  {
@@ -153,93 +108,12 @@
   "source": "local"
  },
  {
-  "id": "d7351f07-8c96-4e8d-8c50-e145ef551fb2",
-  "agent": "Copilot CLI",
-  "repository": "stjudedev/crossplane-configuration-azure",
-  "branch": "main",
-  "summary": "Troubleshoot Crossplane Failures",
-  "created_at": "2026-07-11T03:22:04.933Z",
-  "source": "local"
- },
- {
-  "id": "b257419b-8415-4db8-a14b-5f72f601c869",
-  "agent": "Copilot CLI",
-  "repository": "stjudedev/crossplane-configuration-azure",
-  "branch": "main",
-  "summary": "Troubleshoot Kubernetes Identity Secret",
-  "created_at": "2026-07-13T15:22:27.757Z",
-  "source": "local"
- },
- {
-  "id": "96c5c9a3-8dbb-4ca1-accb-80300e5626b5",
-  "agent": "Copilot CLI",
-  "repository": null,
-  "branch": null,
-  "summary": null,
-  "created_at": "2026-07-13T17:16:46.537Z",
-  "source": "local"
- },
- {
-  "id": "2856a0e4-9708-497a-9927-fb7d490a9324",
-  "agent": "Copilot CLI",
-  "repository": "stjudedev/flux-capacitor",
-  "branch": "main",
-  "summary": null,
-  "created_at": "2026-07-13T17:17:11.722Z",
-  "source": "local"
- },
- {
-  "id": "52f94a3f-c5f5-451f-9cbe-980685b616b3",
-  "agent": "Copilot CLI",
-  "repository": "stjudedev/crossplane-configuration-azure",
-  "branch": "main",
-  "summary": "Patch Kubernetes Object",
-  "created_at": "2026-07-13T17:17:31.743Z",
-  "source": "local"
- },
- {
-  "id": "835fcde5-ce3d-423c-9aae-1885390aebf1",
-  "agent": "Copilot CLI",
-  "repository": null,
-  "branch": null,
-  "summary": null,
-  "created_at": "2026-07-13T17:21:45.277Z",
-  "source": "local"
- },
- {
-  "id": "41638f97-4c22-4039-96d2-58c602460ea6",
-  "agent": "Copilot CLI",
-  "repository": null,
-  "branch": null,
-  "summary": null,
-  "created_at": "2026-07-13T18:52:58.585Z",
-  "source": "local"
- },
- {
-  "id": "aa359561-ea97-4105-ac8d-3027103b8317",
-  "agent": "Copilot CLI",
-  "repository": "stjudedev/crossplane-configuration-azure",
-  "branch": "main",
-  "summary": "Debug Crossplane Object Status",
-  "created_at": "2026-07-13T18:54:16.725Z",
-  "source": "local"
- },
- {
   "id": "ad1bf3f0-7ade-472b-80ff-35c634012b05",
   "agent": "Copilot CLI",
   "repository": "stjudedev/crossplane-configuration-azure",
   "branch": "main",
   "summary": "Troubleshoot ReconcileError Issue",
   "created_at": "2026-07-13T19:33:09.264Z",
-  "source": "local"
- },
- {
-  "id": "a45592be-95cd-4a3a-888b-cc9b11c6e77f",
-  "agent": "Copilot CLI",
-  "repository": "stjudedev/crossplane-configuration-azure",
-  "branch": "main",
-  "summary": "Session Termination Command",
-  "created_at": "2026-07-13T20:23:00.733Z",
   "source": "local"
  },
  {
@@ -258,15 +132,6 @@
   "branch": "main",
   "summary": "Troubleshoot Crossplane Resource Error",
   "created_at": "2026-07-13T20:49:31.389Z",
-  "source": "local"
- },
- {
-  "id": "61480ca2-2dbe-4750-85b6-93bf1d51daf7",
-  "agent": "Copilot CLI",
-  "repository": "stjudedev/crossplane-configuration-azure",
-  "branch": "main",
-  "summary": "Debug Environment Secret Creation",
-  "created_at": "2026-07-13T21:31:42.063Z",
   "source": "local"
  },
  {
@@ -4011,15 +3876,6 @@
   "branch": null,
   "summary": "Image Analysis Session",
   "created_at": "2026-12-10T19:08:46.925Z",
-  "source": "local"
- },
- {
-  "id": "ffb6daf2-095d-45e2-bf44-0beca9358e05",
-  "agent": "Copilot CLI",
-  "repository": null,
-  "branch": null,
-  "summary": "Run Git Command for Secrets",
-  "created_at": "2026-12-10T21:41:38.528Z",
   "source": "local"
  },
  {
